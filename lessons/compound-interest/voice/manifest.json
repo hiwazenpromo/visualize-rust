@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "compound-interest",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 85036,
+  "total_duration_ms": 27085,
+  "embedded_estimate_bytes": 106295,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 3754, "bytes": 11818, "bitrate_bps": 25184, "channels": 1, "sha256": "a1d23b4162711e175a2e45a9801d8543e3450f580224a6206515d9267826a37c"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4652, "bytes": 14542, "bitrate_bps": 25007, "channels": 1, "sha256": "870f04408f0e33b66d569bce8ba0471eae8f681d10708a7ac8d69778eaafb081"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 4301, "bytes": 13440, "bitrate_bps": 24998, "channels": 1, "sha256": "962f809ef071aa822747edbbae4fa98a21bd46f9d52056e6662cea8844b1d88d"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5996, "bytes": 18938, "bitrate_bps": 25267, "channels": 1, "sha256": "5919854954dbbde310bbc768df8d19e7afb4d338f07c50f37eb18f33c510d638"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 3758, "bytes": 11953, "bitrate_bps": 25445, "channels": 1, "sha256": "3d2359f334b9b0ddd33a5822d33489e6467cb08e1e549abab04d7ae1c1143786"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 4624, "bytes": 14345, "bitrate_bps": 24818, "channels": 1, "sha256": "56fa426414114e52004e738d184e5ddb73562477596ffeb8de0fdce55e88d0f7"}
+  ]
+}

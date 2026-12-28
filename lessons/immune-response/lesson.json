@@ -1,0 +1,158 @@
+{
+ "slug": "immune-response",
+ "lang": "en",
+ "topic": "How immune clones expand",
+ "about": "Explain exponential clonal expansion from doubling time.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "days",
+   "label": "Days since infection",
+   "min": 0,
+   "max": 10,
+   "step": 0.5,
+   "default": 5,
+   "unit": "days",
+   "stops": []
+  },
+  {
+   "id": "doublingHours",
+   "label": "Doubling time",
+   "min": 6,
+   "max": 24,
+   "step": 1,
+   "default": 12,
+   "unit": "h",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow clone",
+   "values": {
+    "doublingHours": 24
+   }
+  },
+  {
+   "name": "Fast clone",
+   "values": {
+    "doublingHours": 8
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "One cell matches",
+   "caption": "A single lymphocyte recognises the invader's antigen.",
+   "narration": "A single lymphocyte recognises the invader's antigen.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Cloning begins",
+   "caption": "That cell divides into identical copies of itself.",
+   "narration": "That cell divides into identical copies of itself.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Doubling compounds",
+   "caption": "Every doubling time, the clone doubles again.",
+   "narration": "Every doubling time, the clone doubles again.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Lag then surge",
+   "caption": "Days pass before numbers become an army.",
+   "narration": "Days pass before numbers become an army.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Effectors attack",
+   "caption": "Clone members kill infected cells or make antibodies.",
+   "narration": "Clone members kill infected cells or make antibodies.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Memory remains",
+   "caption": "Surviving memory cells answer faster next time.",
+   "narration": "Surviving memory cells answer faster next time.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "cloneCells",
+   "label": "Clone cells",
+   "unit": "cells",
+   "decimals": 0
+  },
+  {
+   "key": "doublings",
+   "label": "Doublings",
+   "unit": "x",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Grow the clone past 100 million cells.",
+  "output_key": "cloneCells",
+  "target_min": 100000000,
+  "target_max": 2000000000000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Clonal expansion N = 2^(t/Td) from one founding cell with doubling time Td.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Early exponential phase, no resource limit or cell death. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

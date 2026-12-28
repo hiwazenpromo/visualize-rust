@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "blockchain-blocks",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 86106,
+  "total_duration_ms": 27628,
+  "embedded_estimate_bytes": 107635,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4388, "bytes": 13811, "bitrate_bps": 25179, "channels": 1, "sha256": "53b99e0419ccef2cd9dc0b6595eb3afc821492f6e4e45fea9a27312996c69087"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4380, "bytes": 13530, "bitrate_bps": 24712, "channels": 1, "sha256": "913953e538a45bb69e1998c7742033c626639f0ab833c7256663713f08e03f27"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 5036, "bytes": 15787, "bitrate_bps": 25078, "channels": 1, "sha256": "16284339107e03aed48049a321c9f6bf9a90eeaeb3a0821374b6a30232b50928"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 4388, "bytes": 13338, "bitrate_bps": 24317, "channels": 1, "sha256": "f0fe3315f7ce7f91802314e8e5d5bb0008f873f737ea2b5e510c785e20acce7f"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 4346, "bytes": 13787, "bitrate_bps": 25378, "channels": 1, "sha256": "0075856d64c78beca3d8b8cec777bd27afe31b0d427dca75ccacfcc21e18c21f"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5090, "bytes": 15853, "bitrate_bps": 24916, "channels": 1, "sha256": "b8194939ddb21bb8f077457e484c48333f892bd05e9ae4f260736fd478125d90"}
+  ]
+}

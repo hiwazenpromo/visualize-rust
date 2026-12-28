@@ -1,0 +1,159 @@
+{
+ "slug": "greenhouse-effect",
+ "lang": "en",
+ "topic": "Why Earth is warm",
+ "about": "Explain equilibrium temperature from sunlight and albedo, plus greenhouse warming.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "solarConstant",
+   "label": "Solar constant",
+   "min": 1000,
+   "max": 1600,
+   "step": 1,
+   "default": 1361,
+   "unit": "W/m2",
+   "stops": []
+  },
+  {
+   "id": "albedoPct",
+   "label": "Albedo",
+   "min": 0,
+   "max": 60,
+   "step": 1,
+   "default": 30,
+   "unit": "%",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Earth today",
+   "values": {
+    "solarConstant": 1361,
+    "albedoPct": 30
+   }
+  },
+  {
+   "name": "Dark planet",
+   "values": {
+    "albedoPct": 10
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Sunlight arrives",
+   "caption": "Earth intercepts sunlight over its disc, radiates over its sphere.",
+   "narration": "Earth intercepts sunlight over its disc, radiates over its sphere.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Albedo reflects",
+   "caption": "Bright surfaces bounce a share straight back to space.",
+   "narration": "Bright surfaces bounce a share straight back to space.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Balance sets temperature",
+   "caption": "Absorbed sunlight must equal infrared radiated away.",
+   "narration": "Absorbed sunlight must equal infrared radiated away.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Bare Earth is cold",
+   "caption": "Without air, equilibrium is about -18 degrees Celsius.",
+   "narration": "Without air, equilibrium is about -18 degrees Celsius.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Gases trap infrared",
+   "caption": "Greenhouse gases absorb outgoing infrared and re-radiate it.",
+   "narration": "Greenhouse gases absorb outgoing infrared and re-radiate it.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "33 degrees of warmth",
+   "caption": "That trapping lifts the surface to about 15 degrees.",
+   "narration": "That trapping lifts the surface to about 15 degrees.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "equilibriumK",
+   "label": "Equilibrium temp",
+   "unit": "K",
+   "decimals": 0
+  },
+  {
+   "key": "surfaceEstK",
+   "label": "Surface estimate",
+   "unit": "K",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Raise the surface estimate to at least 300 K.",
+  "output_key": "surfaceEstK",
+  "target_min": 300,
+  "target_max": 360
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Equilibrium Te = [S0 (1-a)/(4 sigma)]^(1/4); surface estimate adds the present-day 33 K greenhouse warming.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Blackbody balance; fixed 33 K greenhouse offset. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

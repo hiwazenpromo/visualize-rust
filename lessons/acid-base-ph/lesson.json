@@ -1,0 +1,160 @@
+{
+ "slug": "acid-base-ph",
+ "lang": "en",
+ "topic": "How pH measures acidity",
+ "about": "Explain pH from mixing equal volumes of strong acid and base.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "acidM",
+   "label": "Acid concentration",
+   "min": 0,
+   "max": 0.1,
+   "step": 0.001,
+   "default": 0.02,
+   "unit": "mol/L",
+   "stops": []
+  },
+  {
+   "id": "baseM",
+   "label": "Base concentration",
+   "min": 0,
+   "max": 0.1,
+   "step": 0.001,
+   "default": 0.01,
+   "unit": "mol/L",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Acidic mix",
+   "values": {
+    "acidM": 0.05,
+    "baseM": 0
+   }
+  },
+  {
+   "name": "Basic mix",
+   "values": {
+    "acidM": 0,
+    "baseM": 0.05
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Hydrogen ions define pH",
+   "caption": "pH is minus the log of hydrogen-ion concentration.",
+   "narration": "pH is minus the log of hydrogen-ion concentration.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Log scale bites",
+   "caption": "Each pH unit is a tenfold concentration change.",
+   "narration": "Each pH unit is a tenfold concentration change.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Neutral is seven",
+   "caption": "Pure water sits at pH 7 at room temperature.",
+   "narration": "Pure water sits at pH 7 at room temperature.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Mixing cancels",
+   "caption": "Acid and base neutralise mole for mole.",
+   "narration": "Acid and base neutralise mole for mole.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Excess decides",
+   "caption": "Whichever remains after mixing sets the final pH.",
+   "narration": "Whichever remains after mixing sets the final pH.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Dilution halves",
+   "caption": "Equal volumes halve the excess concentration.",
+   "narration": "Equal volumes halve the excess concentration.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "ph",
+   "label": "pH",
+   "unit": "pH",
+   "decimals": 2
+  },
+  {
+   "key": "poh",
+   "label": "pOH",
+   "unit": "pOH",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Make the mix strongly basic, pH at least 12.",
+  "output_key": "ph",
+  "target_min": 12,
+  "target_max": 14
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Equal volumes: excess [H+] or [OH-] = |Ca - Cb|/2; pH = -log10[H+], pH + pOH = 14.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Strong acid and base, complete dissociation, 25 C. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

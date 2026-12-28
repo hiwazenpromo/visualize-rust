@@ -1,0 +1,158 @@
+{
+ "slug": "bayes-theorem",
+ "lang": "en",
+ "topic": "Why positive tests mislead",
+ "about": "Explain posterior probability from prevalence and false positives.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "prevalencePct",
+   "label": "Prevalence",
+   "min": 0.1,
+   "max": 20,
+   "step": 0.1,
+   "default": 1,
+   "unit": "%",
+   "stops": []
+  },
+  {
+   "id": "falsePositivePct",
+   "label": "False positive rate",
+   "min": 0.1,
+   "max": 20,
+   "step": 0.1,
+   "default": 9,
+   "unit": "%",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rare disease",
+   "values": {
+    "prevalencePct": 0.1
+   }
+  },
+  {
+   "name": "Common disease",
+   "values": {
+    "prevalencePct": 10
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Start with prevalence",
+   "caption": "Before testing, prevalence is your prior probability.",
+   "narration": "Before testing, prevalence is your prior probability.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Sensitivity fixed",
+   "caption": "This test catches 90 percent of true cases.",
+   "narration": "This test catches 90 percent of true cases.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "False alarms flood",
+   "caption": "Healthy people vastly outnumber sick ones when disease is rare.",
+   "narration": "Healthy people vastly outnumber sick ones when disease is rare.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Posterior shrinks",
+   "caption": "Most positives can be false even with a good test.",
+   "narration": "Most positives can be false even with a good test.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Prevalence rescues",
+   "caption": "The same test means far more when disease is common.",
+   "narration": "The same test means far more when disease is common.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Update, do not replace",
+   "caption": "Bayes revises the prior; it never ignores it.",
+   "narration": "Bayes revises the prior; it never ignores it.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "posteriorPct",
+   "label": "Chance truly sick",
+   "unit": "%",
+   "decimals": 1
+  },
+  {
+   "key": "falseAlarmPct",
+   "label": "Chance false alarm",
+   "unit": "%",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Push the posterior above 50 percent.",
+  "output_key": "posteriorPct",
+  "target_min": 50,
+  "target_max": 100
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Bayes: P(sick|+) = 0.90 p / (0.90 p + f (1-p)) for prevalence p, sensitivity 90 percent, false-positive rate f.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Sensitivity fixed at 90 percent. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

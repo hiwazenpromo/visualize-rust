@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "bayes-theorem",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 93504,
+  "total_duration_ms": 30081,
+  "embedded_estimate_bytes": 116880,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 5347, "bytes": 16416, "bitrate_bps": 24561, "channels": 1, "sha256": "f5e7ed965b480c89e0c86a3772ffffa9b801c93a0e25252a0790bc50c7c9e120"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4474, "bytes": 13911, "bitrate_bps": 24874, "channels": 1, "sha256": "d709641f85208cd4eccf94a1d1bcffe0bad1f81be6015ad29e747c74715a4fa8"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 5866, "bytes": 18354, "bitrate_bps": 25031, "channels": 1, "sha256": "2484aa90db06d03d0e716ffad0f1bec84ddb73fd77fa2f62bb7440803b4d285e"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 4995, "bytes": 15503, "bitrate_bps": 24829, "channels": 1, "sha256": "863500ea6ee6d7318f7e70715aad03c044763bbf6324f684144ed1248b2b711a"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 4939, "bytes": 15421, "bitrate_bps": 24978, "channels": 1, "sha256": "6e0b7b011c1ac24633f3036ec5d5dc44d2ff2a89522cbb000860a989e74c64fd"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 4460, "bytes": 13899, "bitrate_bps": 24930, "channels": 1, "sha256": "08831f61a3e62ff00d9a1fab611e4a94a4a80e772374f0150e960112cfabbdc1"}
+  ]
+}

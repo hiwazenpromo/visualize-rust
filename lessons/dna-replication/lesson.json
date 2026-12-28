@@ -1,0 +1,158 @@
+{
+ "slug": "dna-replication",
+ "lang": "en",
+ "topic": "How DNA copies itself",
+ "about": "Explain polymerase speed and fidelity.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "lengthKb",
+   "label": "Length",
+   "min": 1,
+   "max": 5000,
+   "step": 1,
+   "default": 100,
+   "unit": "kb",
+   "stops": []
+  },
+  {
+   "id": "speedBpS",
+   "label": "Polymerase speed",
+   "min": 50,
+   "max": 5000,
+   "step": 50,
+   "default": 1000,
+   "unit": "bp/s",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bacteria",
+   "values": {
+    "speedBpS": 1000
+   }
+  },
+  {
+   "name": "Human cell",
+   "values": {
+    "speedBpS": 50
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Helix unzips",
+   "caption": "Helicase separates the two strands.",
+   "narration": "Helicase separates the two strands.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Primers mark starts",
+   "caption": "Short RNA primers give polymerase a foothold.",
+   "narration": "Short RNA primers give polymerase a foothold.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Polymerase builds",
+   "caption": "New bases pair A-T and C-G along the template.",
+   "narration": "New bases pair A-T and C-G along the template.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Leading and lagging",
+   "caption": "One strand is continuous, the other in fragments.",
+   "narration": "One strand is continuous, the other in fragments.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Proofreading",
+   "caption": "Polymerase checks and fixes most mistakes.",
+   "narration": "Polymerase checks and fixes most mistakes.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Fidelity is extreme",
+   "caption": "Error rates near one in a billion bases after repair.",
+   "narration": "Error rates near one in a billion bases after repair.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "timeMin",
+   "label": "Copy time",
+   "unit": "min",
+   "decimals": 1
+  },
+  {
+   "key": "expectedErrors",
+   "label": "Expected errors",
+   "unit": null,
+   "decimals": 4
+  }
+ ],
+ "challenge": {
+  "prompt": "Copy in under 1 minute.",
+  "output_key": "timeMin",
+  "target_min": 0,
+  "target_max": 1
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Replication time equals length divided by polymerase speed.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "dna-replication",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 91172,
+  "total_duration_ms": 29361,
+  "embedded_estimate_bytes": 113965,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 3183, "bytes": 9980, "bitrate_bps": 25083, "channels": 1, "sha256": "457877ede90e63fc830fd0212fe47f947debda2ef9566886744be70698273159"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4717, "bytes": 14678, "bitrate_bps": 24893, "channels": 1, "sha256": "76a78c10e8af65d7de3df508cc7e6efdfd5af5804c9fc1bc3f58a71c8a3ced49"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 5251, "bytes": 16442, "bitrate_bps": 25049, "channels": 1, "sha256": "a982885c896f483edfa669ea43c1821c5ad90653215f454ed891574c4eaef701"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5516, "bytes": 16920, "bitrate_bps": 24539, "channels": 1, "sha256": "2e270787e08d77b71223d798679083add356e944cb9f5aaf135f21648cc996c1"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 4848, "bytes": 14974, "bitrate_bps": 24709, "channels": 1, "sha256": "a8cbb3d5c9c76e0a73f4d3453f9927994998850246bf45bb71c162397bf2d9a9"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5846, "bytes": 18178, "bitrate_bps": 24875, "channels": 1, "sha256": "6b37986bf29a29e7575c3999d8e0a96fe054cfd56f9ae5d656604d7cf3cb526d"}
+  ]
+}

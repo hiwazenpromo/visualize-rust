@@ -1,0 +1,159 @@
+{
+ "slug": "ideal-gas",
+ "lang": "en",
+ "topic": "How gases push",
+ "about": "Explain pressure from temperature and volume with PV = nRT.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "tempK",
+   "label": "Temperature",
+   "min": 200,
+   "max": 600,
+   "step": 1,
+   "default": 300,
+   "unit": "K",
+   "stops": []
+  },
+  {
+   "id": "volumeL",
+   "label": "Volume",
+   "min": 5,
+   "max": 50,
+   "step": 0.1,
+   "default": 24.6,
+   "unit": "L",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "STP",
+   "values": {
+    "tempK": 273.15,
+    "volumeL": 22.414
+   }
+  },
+  {
+   "name": "Hot gas",
+   "values": {
+    "tempK": 500
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Molecules collide",
+   "caption": "Gas pressure is countless molecular collisions with the walls.",
+   "narration": "Gas pressure is countless molecular collisions with the walls.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Heat speeds molecules",
+   "caption": "Higher temperature means faster molecules and harder hits.",
+   "narration": "Higher temperature means faster molecules and harder hits.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Squeeze raises pressure",
+   "caption": "The same molecules in less volume hit walls more often.",
+   "narration": "The same molecules in less volume hit walls more often.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Kelvin is absolute",
+   "caption": "Temperature must be in kelvin, counted from absolute zero.",
+   "narration": "Temperature must be in kelvin, counted from absolute zero.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "One mole fixed",
+   "caption": "This lesson holds the amount at exactly one mole.",
+   "narration": "This lesson holds the amount at exactly one mole.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Real gases deviate",
+   "caption": "At high pressure real molecules take space and attract.",
+   "narration": "At high pressure real molecules take space and attract.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "pressureAtm",
+   "label": "Pressure",
+   "unit": "atm",
+   "decimals": 2
+  },
+  {
+   "key": "pressureKPa",
+   "label": "Pressure",
+   "unit": "kPa",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a pressure of at least 2 atm.",
+  "output_key": "pressureAtm",
+  "target_min": 2,
+  "target_max": 20
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Ideal gas law PV = nRT with n = 1 mol and R = 0.082057 L atm/(mol K); 1 atm = 101.325 kPa.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Ideal-gas approximation; amount fixed at 1 mol. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

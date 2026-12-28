@@ -1,0 +1,158 @@
+{
+ "slug": "inflation",
+ "lang": "en",
+ "topic": "How inflation erodes purchasing power",
+ "about": "Explain compounding price growth and real value.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "ratePct",
+   "label": "Inflation rate",
+   "min": -2,
+   "max": 30,
+   "step": 0.5,
+   "default": 3,
+   "unit": "%",
+   "stops": []
+  },
+  {
+   "id": "years",
+   "label": "Years",
+   "min": 0,
+   "max": 50,
+   "step": 1,
+   "default": 10,
+   "unit": "yr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low",
+   "values": {
+    "ratePct": 2
+   }
+  },
+  {
+   "name": "High",
+   "values": {
+    "ratePct": 12
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "A basket of goods",
+   "caption": "Inflation tracks the price of a fixed basket over time.",
+   "narration": "Inflation tracks the price of a fixed basket over time.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Compounding",
+   "caption": "Each year prices grow on last year's higher base.",
+   "narration": "Each year prices grow on last year's higher base.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Cash under mattress",
+   "caption": "Idle cash buys less every year prices rise.",
+   "narration": "Idle cash buys less every year prices rise.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Wages chase prices",
+   "caption": "Pay must grow at least as fast to keep real income.",
+   "narration": "Pay must grow at least as fast to keep real income.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Central bank lever",
+   "caption": "Interest rates cool borrowing and demand.",
+   "narration": "Interest rates cool borrowing and demand.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Deflation trap",
+   "caption": "Falling prices reward waiting and can freeze spending.",
+   "narration": "Falling prices reward waiting and can freeze spending.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "priceIndex",
+   "label": "Price index",
+   "unit": null,
+   "decimals": 0
+  },
+  {
+   "key": "purchasingPower",
+   "label": "Purchasing power",
+   "unit": "%",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Make purchasing power fall below 50%.",
+  "output_key": "purchasingPower",
+  "target_min": 0,
+  "target_max": 50
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Price level compounds: index = 100(1+r)^years.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

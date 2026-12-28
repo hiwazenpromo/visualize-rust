@@ -1,0 +1,158 @@
+{
+ "slug": "doppler-effect",
+ "lang": "en",
+ "topic": "Why sirens change pitch",
+ "about": "Explain observed frequency from source speed toward the listener.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "sourceSpeedMS",
+   "label": "Source speed",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 34,
+   "unit": "m/s",
+   "stops": []
+  },
+  {
+   "id": "freqHz",
+   "label": "Emitted frequency",
+   "min": 100,
+   "max": 1000,
+   "step": 10,
+   "default": 440,
+   "unit": "Hz",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow source",
+   "values": {
+    "sourceSpeedMS": 10
+   }
+  },
+  {
+   "name": "Fast source",
+   "values": {
+    "sourceSpeedMS": 80
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Waves bunch up",
+   "caption": "A moving source chases its own wavefronts ahead of it.",
+   "narration": "A moving source chases its own wavefronts ahead of it.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Shorter wavelength",
+   "caption": "Bunched wavefronts mean higher pitch in front.",
+   "narration": "Bunched wavefronts mean higher pitch in front.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Speed of sound fixed",
+   "caption": "Sound speed in air is about 343 metres per second.",
+   "narration": "Sound speed in air is about 343 metres per second.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Approach raises pitch",
+   "caption": "Faster approach, stronger upward shift.",
+   "narration": "Faster approach, stronger upward shift.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Passing drops pitch",
+   "caption": "Once past, wavefronts stretch and pitch falls.",
+   "narration": "Once past, wavefronts stretch and pitch falls.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Astronomers use light",
+   "caption": "The same shift in light reveals stellar motion.",
+   "narration": "The same shift in light reveals stellar motion.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "observedHz",
+   "label": "Observed frequency",
+   "unit": "Hz",
+   "decimals": 0
+  },
+  {
+   "key": "shiftPct",
+   "label": "Pitch shift",
+   "unit": "%",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Push the observed frequency to at least 600 Hz.",
+  "output_key": "observedHz",
+  "target_min": 600,
+  "target_max": 2000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Doppler for approaching source f' = f v/(v - vs) with sound speed v = 343 m/s.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Stationary listener, still air at about 20 C. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

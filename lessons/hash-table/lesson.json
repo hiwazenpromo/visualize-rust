@@ -1,0 +1,164 @@
+{
+ "slug": "hash-table",
+ "lang": "en",
+ "topic": "How hash tables stay fast",
+ "about": "Explain load factor and expected probes from items and buckets.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "items",
+   "label": "Items stored",
+   "min": 10,
+   "max": 10000,
+   "step": 10,
+   "default": 700,
+   "unit": "items",
+   "stops": []
+  },
+  {
+   "id": "buckets",
+   "label": "Buckets",
+   "min": 100,
+   "max": 10000,
+   "step": 50,
+   "default": 1000,
+   "unit": "buckets",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sparse table",
+   "values": {
+    "items": 200
+   }
+  },
+  {
+   "name": "Crowded table",
+   "values": {
+    "items": 2000
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Hash to a bucket",
+   "caption": "A hash function maps each key to one bucket.",
+   "narration": "A hash function maps each key to one bucket.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Collisions happen",
+   "caption": "Different keys can land in the same bucket.",
+   "narration": "Different keys can land in the same bucket.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Load factor measures crowding",
+   "caption": "Items divided by buckets is the load factor.",
+   "narration": "Items divided by buckets is the load factor.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Chains lengthen",
+   "caption": "Crowded tables mean longer chains to search.",
+   "narration": "Crowded tables mean longer chains to search.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Expected probes grow",
+   "caption": "Average search cost rises linearly with load factor.",
+   "narration": "Average search cost rises linearly with load factor.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Resize to stay fast",
+   "caption": "Rehashing into more buckets restores short chains.",
+   "narration": "Rehashing into more buckets restores short chains.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "loadFactor",
+   "label": "Load factor",
+   "unit": "x",
+   "decimals": 2
+  },
+  {
+   "key": "expectedProbes",
+   "label": "Expected probes",
+   "unit": "probes",
+   "decimals": 2
+  },
+  {
+   "key": "emptyBucketPct",
+   "label": "Empty buckets",
+   "unit": "%",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Push expected probes to at least 3.",
+  "output_key": "expectedProbes",
+  "target_min": 3,
+  "target_max": 60
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Chaining hash table: load alpha = n/m, expected successful-search probes approx 1 + alpha/2, empty fraction e^(-alpha).",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Uniform hashing assumption. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

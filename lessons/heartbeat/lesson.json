@@ -1,0 +1,159 @@
+{
+ "slug": "heartbeat",
+ "lang": "en",
+ "topic": "How a heartbeat pumps blood",
+ "about": "Explain cardiac output from rate and stroke volume.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "bpm",
+   "label": "Heart rate",
+   "min": 30,
+   "max": 200,
+   "step": 1,
+   "default": 72,
+   "unit": "bpm",
+   "stops": []
+  },
+  {
+   "id": "strokeVolume",
+   "label": "Stroke volume",
+   "min": 20,
+   "max": 150,
+   "step": 1,
+   "default": 70,
+   "unit": "ml",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rest",
+   "values": {
+    "bpm": 72
+   }
+  },
+  {
+   "name": "Exercise",
+   "values": {
+    "bpm": 150,
+    "strokeVolume": 110
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "The pacemaker fires",
+   "caption": "The SA node triggers atrial contraction, priming the ventricles.",
+   "narration": "The SA node triggers atrial contraction, priming the ventricles.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Ventricles squeeze",
+   "caption": "Ventricular contraction ejects stroke volume into aorta and pulmonary artery.",
+   "narration": "Ventricular contraction ejects stroke volume into aorta and pulmonary artery.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Valves enforce one way",
+   "caption": "Mitral and aortic valves prevent backflow during ejection and filling.",
+   "narration": "Mitral and aortic valves prevent backflow during ejection and filling.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Rate times volume",
+   "caption": "Cardiac output equals heart rate multiplied by stroke volume.",
+   "narration": "Cardiac output equals heart rate multiplied by stroke volume.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Exercise demand",
+   "caption": "Rising demand raises both rate and stroke volume, multiplying output.",
+   "narration": "Rising demand raises both rate and stroke volume, multiplying output.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Too fast to fill",
+   "caption": "Extreme rates shorten filling time, so output stops rising.",
+   "narration": "Extreme rates shorten filling time, so output stops rising.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "cardiacOutput",
+   "label": "Cardiac output",
+   "unit": "L/min",
+   "decimals": 2
+  },
+  {
+   "key": "cycleSec",
+   "label": "Cycle",
+   "unit": "s",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a cardiac output of at least 12 L/min.",
+  "output_key": "cardiacOutput",
+  "target_min": 12,
+  "target_max": 40
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Cardiac output equals heart rate times stroke volume.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

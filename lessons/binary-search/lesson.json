@@ -1,0 +1,158 @@
+{
+ "slug": "binary-search",
+ "lang": "en",
+ "topic": "How binary search halves the hunt",
+ "about": "Explain logarithmic search on sorted data.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "items",
+   "label": "Items",
+   "min": 2,
+   "max": 1000000,
+   "step": 1,
+   "default": 1024,
+   "unit": null,
+   "stops": []
+  },
+  {
+   "id": "unused",
+   "label": "Unused",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "unit": null,
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small",
+   "values": {
+    "items": 16
+   }
+  },
+  {
+   "name": "Huge",
+   "values": {
+    "items": 1000000
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Sorted is required",
+   "caption": "Binary search only works on ordered data.",
+   "narration": "Binary search only works on ordered data.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Check the middle",
+   "caption": "One comparison eliminates half the candidates.",
+   "narration": "One comparison eliminates half the candidates.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Halve again",
+   "caption": "Each step halves what remains.",
+   "narration": "Each step halves what remains.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Logarithm counts steps",
+   "caption": "Steps grow with log2 of the size.",
+   "narration": "Steps grow with log2 of the size.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Million in twenty",
+   "caption": "A million items need at most twenty checks.",
+   "narration": "A million items need at most twenty checks.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Linear crawls",
+   "caption": "Scanning one by one averages half the list.",
+   "narration": "Scanning one by one averages half the list.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "maxSteps",
+   "label": "Max steps",
+   "unit": null,
+   "decimals": 0
+  },
+  {
+   "key": "speedup",
+   "label": "Speedup vs linear",
+   "unit": "x",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a speedup above 1000x.",
+  "output_key": "speedup",
+  "target_min": 1000,
+  "target_max": 1000000000.0
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Binary search needs at most ceil(log2 n) comparisons.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

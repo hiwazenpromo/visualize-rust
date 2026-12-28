@@ -1,0 +1,160 @@
+{
+ "slug": "attention",
+ "lang": "en",
+ "topic": "How transformer attention works",
+ "about": "Explain quadratic attention cost and heads.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "seqLen",
+   "label": "Sequence length",
+   "min": 8,
+   "max": 8192,
+   "step": 8,
+   "default": 512,
+   "unit": "tok",
+   "stops": []
+  },
+  {
+   "id": "heads",
+   "label": "Heads",
+   "min": 1,
+   "max": 32,
+   "step": 1,
+   "default": 8,
+   "unit": null,
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small",
+   "values": {
+    "seqLen": 128,
+    "heads": 4
+   }
+  },
+  {
+   "name": "Large",
+   "values": {
+    "seqLen": 4096,
+    "heads": 16
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Tokens become vectors",
+   "caption": "Each token is embedded and given query, key and value vectors.",
+   "narration": "Each token is embedded and given query, key and value vectors.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Every pair scores",
+   "caption": "Queries dot keys: every token scores every other token.",
+   "narration": "Queries dot keys: every token scores every other token.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Softmax focuses",
+   "caption": "Scores become weights that sum to one per token.",
+   "narration": "Scores become weights that sum to one per token.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Heads specialize",
+   "caption": "Parallel heads track syntax, position and meaning separately.",
+   "narration": "Parallel heads track syntax, position and meaning separately.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Quadratic cost",
+   "caption": "Doubling length quadruples the pair count.",
+   "narration": "Doubling length quadruples the pair count.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Context limits",
+   "caption": "Long context is expensive because attention is quadratic.",
+   "narration": "Long context is expensive because attention is quadratic.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "attnWeightsK",
+   "label": "Attention weights",
+   "unit": "k",
+   "decimals": 0
+  },
+  {
+   "key": "pairsPerHeadK",
+   "label": "Pairs/head",
+   "unit": "k",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Exceed one million attention weights (1000k).",
+  "output_key": "attnWeightsK",
+  "target_min": 1000,
+  "target_max": 1000000000.0
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Attention computes all token pairs, so cost grows with sequence length squared.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

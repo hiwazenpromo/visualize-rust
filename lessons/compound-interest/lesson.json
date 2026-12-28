@@ -1,0 +1,164 @@
+{
+ "slug": "compound-interest",
+ "lang": "en",
+ "topic": "How compound interest grows money",
+ "about": "Explain exponential growth and doubling.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "ratePct",
+   "label": "Annual rate",
+   "min": 0,
+   "max": 30,
+   "step": 0.5,
+   "default": 7,
+   "unit": "%",
+   "stops": []
+  },
+  {
+   "id": "years",
+   "label": "Years",
+   "min": 0,
+   "max": 60,
+   "step": 1,
+   "default": 20,
+   "unit": "yr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Saver",
+   "values": {
+    "ratePct": 3
+   }
+  },
+  {
+   "name": "Investor",
+   "values": {
+    "ratePct": 10
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Interest on principal",
+   "caption": "Year one earns on the deposit alone.",
+   "narration": "Year one earns on the deposit alone.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Interest on interest",
+   "caption": "Later years earn on accumulated gains too.",
+   "narration": "Later years earn on accumulated gains too.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Exponent takes over",
+   "caption": "Growth curves upward, not in a straight line.",
+   "narration": "Growth curves upward, not in a straight line.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Rule of 72",
+   "caption": "Doubling time is roughly 72 divided by the rate.",
+   "narration": "Doubling time is roughly 72 divided by the rate.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Time beats timing",
+   "caption": "Starting early beats depositing more later.",
+   "narration": "Starting early beats depositing more later.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Debt mirrors it",
+   "caption": "Compound interest also grows what you owe.",
+   "narration": "Compound interest also grows what you owe.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "multiplier",
+   "label": "Multiplier",
+   "unit": "x",
+   "decimals": 2
+  },
+  {
+   "key": "valuePer100",
+   "label": "Value per 100",
+   "unit": null,
+   "decimals": 0
+  },
+  {
+   "key": "doublingYears",
+   "label": "Doubling time",
+   "unit": "yr",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Grow money at least 4x.",
+  "output_key": "multiplier",
+  "target_min": 4,
+  "target_max": 1000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Compound growth: value = principal (1+r)^years.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

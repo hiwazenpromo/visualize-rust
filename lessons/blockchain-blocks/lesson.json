@@ -1,0 +1,158 @@
+{
+ "slug": "blockchain-blocks",
+ "lang": "en",
+ "topic": "Why mining takes work",
+ "about": "Explain expected mining attempts from leading-zero bits and hash rate.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "leadingZeroBits",
+   "label": "Required zero bits",
+   "min": 8,
+   "max": 32,
+   "step": 1,
+   "default": 20,
+   "unit": "bits",
+   "stops": []
+  },
+  {
+   "id": "hashRateMHs",
+   "label": "Hash rate",
+   "min": 1,
+   "max": 1000,
+   "step": 1,
+   "default": 100,
+   "unit": "MH/s",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Easy target",
+   "values": {
+    "leadingZeroBits": 12
+   }
+  },
+  {
+   "name": "Hard target",
+   "values": {
+    "leadingZeroBits": 28
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Hash the block",
+   "caption": "Miners hash block data with a changing nonce.",
+   "narration": "Miners hash block data with a changing nonce.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Target sets difficulty",
+   "caption": "A valid hash must start with enough zero bits.",
+   "narration": "A valid hash must start with enough zero bits.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Each bit doubles work",
+   "caption": "One more required zero bit halves success odds.",
+   "narration": "One more required zero bit halves success odds.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Attempts are geometric",
+   "caption": "Expected attempts equal two to the bits.",
+   "narration": "Expected attempts equal two to the bits.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Hash rate races",
+   "caption": "Faster hardware tries more nonces per second.",
+   "narration": "Faster hardware tries more nonces per second.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Difficulty self-adjusts",
+   "caption": "Networks retarget difficulty to steady block times.",
+   "narration": "Networks retarget difficulty to steady block times.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "expectedAttempts",
+   "label": "Expected attempts",
+   "unit": "hashes",
+   "decimals": 0
+  },
+  {
+   "key": "expectedSec",
+   "label": "Expected time",
+   "unit": "s",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Make expected mining time at least 60 seconds.",
+  "output_key": "expectedSec",
+  "target_min": 60,
+  "target_max": 10000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Each hash succeeds with probability 2^(-bits); expected attempts 2^bits, expected seconds = attempts / hash rate.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Independent uniform hashes. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

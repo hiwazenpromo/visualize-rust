@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "greenhouse-effect",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 109740,
+  "total_duration_ms": 35517,
+  "embedded_estimate_bytes": 137175,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 6823, "bytes": 20727, "bitrate_bps": 24302, "channels": 1, "sha256": "658189298800988f7b22f91a0ff20ed0586ab45130c0ff466616b279f741fefb"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 5148, "bytes": 16011, "bitrate_bps": 24881, "channels": 1, "sha256": "d611537e54c5aaa7dc603e96cb77cba7c2f8cb7a9fb9624c3c5763d61c929ec7"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 5352, "bytes": 16762, "bitrate_bps": 25055, "channels": 1, "sha256": "fb3be4d4415aa9e8bad35b90436e67dd4450912464a446b0bb5f29d7208aced2"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 6876, "bytes": 21350, "bitrate_bps": 24840, "channels": 1, "sha256": "e9d976a7790a749b575a7acdfc070cfe5dd9a0aeab5f3fd4de7f870f69ead5f5"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 6071, "bytes": 18665, "bitrate_bps": 24595, "channels": 1, "sha256": "312232dfeefccdd985fb7669a230327efe7c3d597ede5a26574fc13c765f7a4a"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5247, "bytes": 16225, "bitrate_bps": 24737, "channels": 1, "sha256": "4aa31021036ce467f7b9e9026712a1afa893a4642e175881ff736c6b48f09eac"}
+  ]
+}
