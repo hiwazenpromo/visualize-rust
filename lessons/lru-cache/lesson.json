@@ -1,0 +1,191 @@
+{
+  "slug": "lru-cache",
+  "topic": "How an LRU cache evicts",
+  "about": "Least-recently-used eviction over a deterministic request trace; capacity and locality are yours to move.",
+  "engine": "diagram",
+  "mode": "interactive",
+  "controls": [
+    {
+      "id": "capacity",
+      "label": "Capacity",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "default": 4,
+      "unit": null
+    },
+    {
+      "id": "locality",
+      "label": "Locality",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60,
+      "unit": "%"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Tight",
+      "values": {
+        "capacity": 3
+      }
+    },
+    {
+      "name": "Roomy",
+      "values": {
+        "capacity": 6
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "A small fast shelf",
+      "caption": "The cache holds a few keys; everything else lives in slow storage.",
+      "narration": "A cache is a small, fast shelf in front of slow storage. It can only hold a few keys, so every arrival forces a choice.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 60
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "Hits and misses",
+      "caption": "A request for a resident key is a hit; anything else is a miss.",
+      "narration": "Ask for a key already on the shelf and that is a hit. Ask for anything else and it is a miss: fetch it, then shelve it.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 60
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "Recency is the ranking",
+      "caption": "Every touch moves a key to the most-recently-used end.",
+      "narration": "LRU ranks keys by recency. Each hit promotes its key to the front, so the back of the strip is always the stalest key.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 75
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "Eviction",
+      "caption": "When the shelf is full, the least recently used key leaves.",
+      "narration": "When a miss arrives at a full shelf, the least recently used key is evicted to make room. Watch the eviction count.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 40
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "Locality saves you",
+      "caption": "Real workloads re-ask for a hot set; LRU keeps it resident.",
+      "narration": "Real workloads have locality: a small hot set gets most of the requests. Raise locality and the hit rate climbs, because the hot keys never go stale.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 90
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "Capacity vs locality",
+      "caption": "A bigger shelf helps most when locality is weak.",
+      "narration": "Capacity and locality trade off. With weak locality even a roomy cache thrashes; with strong locality a tight cache already hits most requests. Try both variants.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 20
+      },
+      "claims": [
+        "lru-def"
+      ]
+    }
+  ],
+  "telemetry": [
+    {
+      "key": "hitRate",
+      "label": "Hit rate",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "key": "hits",
+      "label": "Hits",
+      "unit": null,
+      "decimals": 0
+    },
+    {
+      "key": "misses",
+      "label": "Misses",
+      "unit": null,
+      "decimals": 0
+    },
+    {
+      "key": "evictions",
+      "label": "Evictions",
+      "unit": null,
+      "decimals": 0
+    }
+  ],
+  "challenge": {
+    "prompt": "Reach a hit rate of at least 70% — capacity and locality are both yours.",
+    "output_key": "hitRate",
+    "target_min": 70,
+    "target_max": 100
+  },
+  "evidence": {
+    "claims": [
+      {
+        "id": "lru-def",
+        "text": "LRU evicts the least recently used entry when the cache is full; hits promote entries to most-recently-used.",
+        "source_title": "Standard cache replacement policy definition (teaching model)",
+        "source_url": null,
+        "excerpt_sha256": null,
+        "assumption": "Request trace is a deterministic teaching trace (240 requests, 8 keys, 3-key hot set), not measured workload data."
+      }
+    ],
+    "refresh_by": null,
+    "domain": "computer science"
+  }
+}

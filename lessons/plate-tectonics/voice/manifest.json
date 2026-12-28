@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "plate-tectonics",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 98480,
+  "total_duration_ms": 31570,
+  "embedded_estimate_bytes": 123100,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 5253, "bytes": 16338, "bitrate_bps": 24881, "channels": 1, "sha256": "f809fec129def250f49b8dd506c9d3c9b6f677481669a657717b4c302012ab1f"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4066, "bytes": 12763, "bitrate_bps": 25111, "channels": 1, "sha256": "1924c13b0cc28be4c87e1db1ee90adce1b72239096d34c4cfc7cfaade2591038"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 5506, "bytes": 17299, "bitrate_bps": 25134, "channels": 1, "sha256": "23f7dfa5501b7eec5deb4d406e09787cb159711360eabe34a8231808f8d7f825"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 6371, "bytes": 19980, "bitrate_bps": 25088, "channels": 1, "sha256": "543521d8ead105843e8bd6734ca2bfdb74c8f607ba6ce6b1cd5b627a92cd03f8"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 4991, "bytes": 15327, "bitrate_bps": 24567, "channels": 1, "sha256": "ac91e467eef2682fb212342581eeedc30df9dd3b478ae2319a7a9e1d9ac6d5d0"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5383, "bytes": 16773, "bitrate_bps": 24927, "channels": 1, "sha256": "7c537f15716b726ba9f17cfe0efc1645f8758e6c990f5b7692de2d3f0f49edfa"}
+  ]
+}

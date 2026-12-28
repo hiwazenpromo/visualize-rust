@@ -1,0 +1,158 @@
+{
+ "slug": "plate-tectonics",
+ "lang": "en",
+ "topic": "How continents drift",
+ "about": "Explain displacement from plate speed over geologic time.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "rateCmYr",
+   "label": "Plate speed",
+   "min": 1,
+   "max": 15,
+   "step": 0.5,
+   "default": 5,
+   "unit": "cm/yr",
+   "stops": []
+  },
+  {
+   "id": "yearsMyr",
+   "label": "Time span",
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "default": 10,
+   "unit": "Myr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow ridge",
+   "values": {
+    "rateCmYr": 2
+   }
+  },
+  {
+   "name": "Fast Pacific plate",
+   "values": {
+    "rateCmYr": 10
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Plates move",
+   "caption": "Earth's rigid plates creep a few centimetres per year.",
+   "narration": "Earth's rigid plates creep a few centimetres per year.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Fingernail pace",
+   "caption": "Typical plate speed matches fingernail growth.",
+   "narration": "Typical plate speed matches fingernail growth.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Time multiplies",
+   "caption": "Centimetres per year become kilometres per million years.",
+   "narration": "Centimetres per year become kilometres per million years.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Oceans open",
+   "caption": "Seafloor spreading widens oceans over tens of millions of years.",
+   "narration": "Seafloor spreading widens oceans over tens of millions of years.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Collisions build ranges",
+   "caption": "Converging plates crumple crust into mountain belts.",
+   "narration": "Converging plates crumple crust into mountain belts.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Rates vary",
+   "caption": "Fast plates move several times quicker than slow ones.",
+   "narration": "Fast plates move several times quicker than slow ones.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "displacementKm",
+   "label": "Displacement",
+   "unit": "km",
+   "decimals": 0
+  },
+  {
+   "key": "displacementMi",
+   "label": "Displacement",
+   "unit": "mi",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Move a plate at least 2000 km.",
+  "output_key": "displacementKm",
+  "target_min": 2000,
+  "target_max": 50000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Displacement = rate x time; 1 cm/yr sustained for 1 Myr moves a plate 10 km.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Constant rate over the whole span. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

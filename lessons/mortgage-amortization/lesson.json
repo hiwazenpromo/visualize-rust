@@ -1,0 +1,158 @@
+{
+ "slug": "mortgage-amortization",
+ "lang": "en",
+ "topic": "What a mortgage really costs",
+ "about": "Explain monthly payment and total interest from principal and rate.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "principalUsd",
+   "label": "Loan amount",
+   "min": 50000,
+   "max": 1000000,
+   "step": 5000,
+   "default": 300000,
+   "unit": "USD",
+   "stops": []
+  },
+  {
+   "id": "ratePct",
+   "label": "Annual rate",
+   "min": 0,
+   "max": 15,
+   "step": 0.1,
+   "default": 6,
+   "unit": "%",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low rate",
+   "values": {
+    "ratePct": 3
+   }
+  },
+  {
+   "name": "High rate",
+   "values": {
+    "ratePct": 9
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Borrowed principal",
+   "caption": "The loan amount is repaid over 30 years here.",
+   "narration": "The loan amount is repaid over 30 years here.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Interest first",
+   "caption": "Early payments are mostly interest, little principal.",
+   "narration": "Early payments are mostly interest, little principal.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Balance shrinks slowly",
+   "caption": "Amortization bends: principal share grows each year.",
+   "narration": "Amortization bends: principal share grows each year.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Rate dominates",
+   "caption": "A few rate points change total interest hugely.",
+   "narration": "A few rate points change total interest hugely.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Fixed payment",
+   "caption": "The monthly payment stays constant while its split shifts.",
+   "narration": "The monthly payment stays constant while its split shifts.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Total cost surprises",
+   "caption": "Over 30 years interest can exceed the amount borrowed.",
+   "narration": "Over 30 years interest can exceed the amount borrowed.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "monthlyPayment",
+   "label": "Monthly payment",
+   "unit": "USD",
+   "decimals": 0
+  },
+  {
+   "key": "totalInterest",
+   "label": "Total interest",
+   "unit": "USD",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Get the monthly payment under 1000 USD.",
+  "output_key": "monthlyPayment",
+  "target_min": 0,
+  "target_max": 1000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Payment M = P r (1+r)^n / ((1+r)^n - 1) with monthly rate r and n = 360 payments; total interest = 360M - P.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Fixed-rate 30-year loan, no fees or taxes. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

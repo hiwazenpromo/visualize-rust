@@ -1,0 +1,159 @@
+{
+ "slug": "photosynthesis",
+ "lang": "en",
+ "topic": "How photosynthesis feeds the world",
+ "about": "Explain light and CO2 limits on plant growth.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "lightPct",
+   "label": "Light",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 60,
+   "unit": "%",
+   "stops": []
+  },
+  {
+   "id": "co2Ppm",
+   "label": "CO2",
+   "min": 100,
+   "max": 2000,
+   "step": 10,
+   "default": 420,
+   "unit": "ppm",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Shade",
+   "values": {
+    "lightPct": 15
+   }
+  },
+  {
+   "name": "Greenhouse",
+   "values": {
+    "lightPct": 90,
+    "co2Ppm": 1000
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Chlorophyll catches light",
+   "caption": "Pigments absorb photons in the leaf.",
+   "narration": "Pigments absorb photons in the leaf.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Water splits",
+   "caption": "Light reactions split water and release oxygen.",
+   "narration": "Light reactions split water and release oxygen.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Carbon builds sugar",
+   "caption": "CO2 is fixed into carbohydrates.",
+   "narration": "CO2 is fixed into carbohydrates.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Light saturates",
+   "caption": "Beyond a point extra light adds little.",
+   "narration": "Beyond a point extra light adds little.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "CO2 can limit",
+   "caption": "Low CO2 starves the Calvin cycle.",
+   "narration": "Low CO2 starves the Calvin cycle.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Oxygen gift",
+   "caption": "Nearly all atmospheric oxygen comes from this process.",
+   "narration": "Nearly all atmospheric oxygen comes from this process.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "ratePct",
+   "label": "Photosynthesis rate",
+   "unit": "%",
+   "decimals": 0
+  },
+  {
+   "key": "oxygenRel",
+   "label": "Oxygen output",
+   "unit": "%",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Push the rate above 60%.",
+  "output_key": "ratePct",
+  "target_min": 60,
+  "target_max": 100
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Photosynthesis rate saturates with light and is limited by CO2 supply.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

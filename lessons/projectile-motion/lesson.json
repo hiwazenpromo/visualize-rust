@@ -1,0 +1,164 @@
+{
+ "slug": "projectile-motion",
+ "lang": "en",
+ "topic": "How a projectile flies",
+ "about": "Explain range, height and flight time from launch speed and angle.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "speedMS",
+   "label": "Launch speed",
+   "min": 5,
+   "max": 60,
+   "step": 1,
+   "default": 20,
+   "unit": "m/s",
+   "stops": []
+  },
+  {
+   "id": "angleDeg",
+   "label": "Launch angle",
+   "min": 5,
+   "max": 85,
+   "step": 1,
+   "default": 45,
+   "unit": "deg",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low arc",
+   "values": {
+    "angleDeg": 30
+   }
+  },
+  {
+   "name": "High arc",
+   "values": {
+    "angleDeg": 60
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Split the velocity",
+   "caption": "Launch speed splits into horizontal and vertical parts.",
+   "narration": "Launch speed splits into horizontal and vertical parts.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Gravity owns vertical",
+   "caption": "Only the vertical part fights gravity, setting flight time.",
+   "narration": "Only the vertical part fights gravity, setting flight time.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Horizontal coasts",
+   "caption": "With no air resistance the horizontal speed never changes.",
+   "narration": "With no air resistance the horizontal speed never changes.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Range peaks at 45",
+   "caption": "Range follows sin(2 angle), largest at 45 degrees.",
+   "narration": "Range follows sin(2 angle), largest at 45 degrees.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Speed counts squared",
+   "caption": "Doubling launch speed quadruples the range.",
+   "narration": "Doubling launch speed quadruples the range.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Height from vertical",
+   "caption": "Peak height depends only on the vertical speed squared.",
+   "narration": "Peak height depends only on the vertical speed squared.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "rangeM",
+   "label": "Range",
+   "unit": "m",
+   "decimals": 1
+  },
+  {
+   "key": "maxHeightM",
+   "label": "Max height",
+   "unit": "m",
+   "decimals": 1
+  },
+  {
+   "key": "flightTimeSec",
+   "label": "Flight time",
+   "unit": "s",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a range of at least 100 m.",
+  "output_key": "rangeM",
+  "target_min": 100,
+  "target_max": 500
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Range R = v^2 sin(2 theta)/g, height H = (v sin theta)^2/(2g), time T = 2 v sin theta/g with g = 9.81 m/s2.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook vacuum trajectory; air resistance ignored. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

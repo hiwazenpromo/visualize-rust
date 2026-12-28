@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "mortgage-amortization",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 93159,
+  "total_duration_ms": 29829,
+  "embedded_estimate_bytes": 116450,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4111, "bytes": 13007, "bitrate_bps": 25311, "channels": 1, "sha256": "d7efbd180717bbe22c7b107ac1b2fa8d7ee446c7c1a61c4e6de02e1e5d46bbd9"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 5201, "bytes": 16297, "bitrate_bps": 25067, "channels": 1, "sha256": "8d43d1385036e5777808fe75f41c60c41b07740b89c3d916a9e234314c8bbc48"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 4941, "bytes": 15218, "bitrate_bps": 24639, "channels": 1, "sha256": "882cc7cc23a163bc9634fc15f5b24f531d1164a56203aad816efc06b478c1d29"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 4436, "bytes": 13872, "bitrate_bps": 25017, "channels": 1, "sha256": "b652c19a6936f68c3c295778bf0598cbc6d42e3526b246b135ff5bfe9828a110"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5564, "bytes": 17246, "bitrate_bps": 24796, "channels": 1, "sha256": "9db4639ef3b79f765af988666047fa25c11cff9e24d9acf5d677599d7f7d71c7"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5576, "bytes": 17519, "bitrate_bps": 25134, "channels": 1, "sha256": "938307ef57dbdf1259bb0e2c38a29a2a60aa3e165e1fe92bdffd5829413bf5b9"}
+  ]
+}

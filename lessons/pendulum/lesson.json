@@ -1,0 +1,158 @@
+{
+ "slug": "pendulum",
+ "lang": "en",
+ "topic": "How a pendulum keeps time",
+ "about": "Explain period from length and gravity.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "lengthM",
+   "label": "Length",
+   "min": 0.1,
+   "max": 5,
+   "step": 0.1,
+   "default": 1,
+   "unit": "m",
+   "stops": []
+  },
+  {
+   "id": "gravity",
+   "label": "Gravity",
+   "min": 1,
+   "max": 25,
+   "step": 0.01,
+   "default": 9.81,
+   "unit": "m/s2",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Earth",
+   "values": {
+    "gravity": 9.81
+   }
+  },
+  {
+   "name": "Moon",
+   "values": {
+    "gravity": 1.62
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Gravity restores",
+   "caption": "Displacement creates a restoring force toward center.",
+   "narration": "Displacement creates a restoring force toward center.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Length sets tempo",
+   "caption": "Longer pendulums swing slower, with square-root scaling.",
+   "narration": "Longer pendulums swing slower, with square-root scaling.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Mass cancels",
+   "caption": "Bob mass does not change the period.",
+   "narration": "Bob mass does not change the period.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Gravity matters",
+   "caption": "Weaker gravity means a lazier swing.",
+   "narration": "Weaker gravity means a lazier swing.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Clocks exploit it",
+   "caption": "A fixed length gives a fixed tick.",
+   "narration": "A fixed length gives a fixed tick.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Small angles",
+   "caption": "The simple formula assumes small swing angles.",
+   "narration": "The simple formula assumes small swing angles.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "periodSec",
+   "label": "Period",
+   "unit": "s",
+   "decimals": 2
+  },
+  {
+   "key": "freqHz",
+   "label": "Frequency",
+   "unit": "Hz",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Make the period at least 3 seconds.",
+  "output_key": "periodSec",
+  "target_min": 3,
+  "target_max": 20
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Pendulum period T = 2pi sqrt(L/g) for small angles.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

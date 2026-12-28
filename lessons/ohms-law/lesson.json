@@ -1,0 +1,160 @@
+{
+ "slug": "ohms-law",
+ "lang": "en",
+ "topic": "How Ohm's law governs circuits",
+ "about": "Explain voltage, current, resistance and power.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "voltage",
+   "label": "Voltage",
+   "min": 0,
+   "max": 48,
+   "step": 0.5,
+   "default": 12,
+   "unit": "V",
+   "stops": []
+  },
+  {
+   "id": "resistance",
+   "label": "Resistance",
+   "min": 0.5,
+   "max": 200,
+   "step": 0.5,
+   "default": 6,
+   "unit": "ohm",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "LED",
+   "values": {
+    "voltage": 3,
+    "resistance": 150
+   }
+  },
+  {
+   "name": "Heater",
+   "values": {
+    "voltage": 48,
+    "resistance": 12
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Voltage pushes",
+   "caption": "Potential difference drives charge around the loop.",
+   "narration": "Potential difference drives charge around the loop.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Resistance opposes",
+   "caption": "The resistor limits how much current flows.",
+   "narration": "The resistor limits how much current flows.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Current responds",
+   "caption": "Current equals voltage divided by resistance.",
+   "narration": "Current equals voltage divided by resistance.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Power becomes heat",
+   "caption": "Electrical power V times I turns into heat or light.",
+   "narration": "Electrical power V times I turns into heat or light.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Short circuit",
+   "caption": "Near-zero resistance means dangerous current.",
+   "narration": "Near-zero resistance means dangerous current.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Series adds up",
+   "caption": "Series resistors sum; parallel paths divide current.",
+   "narration": "Series resistors sum; parallel paths divide current.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "currentA",
+   "label": "Current",
+   "unit": "A",
+   "decimals": 2
+  },
+  {
+   "key": "powerW",
+   "label": "Power",
+   "unit": "W",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Dissipate at least 100 W.",
+  "output_key": "powerW",
+  "target_min": 100,
+  "target_max": 10000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Ohm's law: V = I R, and power P = V I.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "lens-optics",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 107726,
+  "total_duration_ms": 34726,
+  "embedded_estimate_bytes": 134660,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 6043, "bytes": 18607, "bitrate_bps": 24632, "channels": 1, "sha256": "a8a25c8c89c59e66cae43d9b035a0c16a2220aea065ff28bfe64b142f3d849f5"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 5786, "bytes": 18009, "bitrate_bps": 24900, "channels": 1, "sha256": "bba7c08b4a778d5266267a9c41db12b9f9f2da86e45102c98b893043b4418a3f"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 6601, "bytes": 20158, "bitrate_bps": 24430, "channels": 1, "sha256": "d67dea7d43a7f40899a06e9489f50729de14f1fe40c68794fe6f8375b1156772"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5202, "bytes": 16428, "bitrate_bps": 25264, "channels": 1, "sha256": "7830d71fee9468359a2eb053358fb8d2f5e64ccbfe11249f3e7a38c4413a3e5a"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5945, "bytes": 18484, "bitrate_bps": 24873, "channels": 1, "sha256": "b42412f40f18385965f464734e0d654be20f2ad2af241de520bfb6df9f6fb46f"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5149, "bytes": 16040, "bitrate_bps": 24921, "channels": 1, "sha256": "f80a1c016fa2395d09db5ad7fa67d7e09cb71996983dc0a70100e4510c3887f4"}
+  ]
+}

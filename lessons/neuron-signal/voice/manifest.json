@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "neuron-signal",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 98169,
+  "total_duration_ms": 31557,
+  "embedded_estimate_bytes": 122715,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4518, "bytes": 14150, "bitrate_bps": 25055, "channels": 1, "sha256": "eb758b733ffc062c68f0fe154a7a908c93ff6f0b4be9f398c97112cbbae35c8f"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4902, "bytes": 15283, "bitrate_bps": 24941, "channels": 1, "sha256": "7a379a20a16a766eabf0b55c49518deb05fa5ad91fd7be3ae150f79622ae8ba3"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 4791, "bytes": 15003, "bitrate_bps": 25051, "channels": 1, "sha256": "57655162bb71ff9b1917eaa47a21359e9253eda4eade301dad28bc8814ea31ab"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5407, "bytes": 16813, "bitrate_bps": 24875, "channels": 1, "sha256": "92dac4999e6a12999cd10849a0ab4412b621b66e72ae5a8f28c4688c0546fc67"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5708, "bytes": 17911, "bitrate_bps": 25103, "channels": 1, "sha256": "a6b5246ada510f29f63b01242bc0b5161dd0140f85919f1e5ed53bf321084039"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 6231, "bytes": 19009, "bitrate_bps": 24405, "channels": 1, "sha256": "06d0aa09b0c1d72b74290818c7b6404a7a3a5570ef247aa6963bb00034196217"}
+  ]
+}

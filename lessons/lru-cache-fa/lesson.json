@@ -1,0 +1,175 @@
+{
+  "slug": "lru-cache-fa",
+  "lang": "fa-IR",
+  "topic": "کش LRU چطور حذف می‌کند؟",
+  "about": "حذف کم‌استفاده‌ترین داده روی یک ردیف درخواست قطعی؛ ظرفیت و محلی‌بودن دست توست.",
+  "engine": "diagram",
+  "mode": "interactive",
+  "controls": [
+    {
+      "id": "capacity",
+      "label": "ظرفیت",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "default": 4,
+      "unit": null
+    },
+    {
+      "id": "locality",
+      "label": "محلی‌بودن",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60,
+      "unit": "%"
+    }
+  ],
+  "variants": [
+    {
+      "name": "تنگ",
+      "values": {
+        "capacity": 3
+      }
+    },
+    {
+      "name": "جادار",
+      "values": {
+        "capacity": 6
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "یک قفسه کوچک و سریع",
+      "caption": "کش چند کلید را نگه می‌دارد؛ بقیه در حافظه کند می‌مانند.",
+      "narration": "کش یک قفسه کوچک و سریع جلوی حافظه کند است. فقط چند کلید جا می‌شود، پس هر ورود تازه یک انتخاب را تحمیل می‌کند.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 60
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "برخورد و از دست رفتن",
+      "caption": "درخواست کلید موجود برخورد است؛ هر چیز دیگر از دست رفتن.",
+      "narration": "کلیدی را بخواه که روی قفسه است: برخورد. هر چیز دیگر از دست رفتن است: بیاورش و روی قفسه بگذار.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 60
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "تازگی، رتبه‌بندی است",
+      "caption": "هر لمس، کلید را به سمت تازه‌ترین می‌برد.",
+      "narration": "LRU کلیدها را بر اساس تازگی رتبه‌بندی می‌کند. هر برخورد کلیدش را جلو می‌آورد، پس انتهای نوار همیشه کهنه‌ترین کلید است.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 75
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "حذف از انتها",
+      "caption": "وقتی قفسه پر است، کهنه‌ترین کلید بیرون می‌رود.",
+      "narration": "وقتی ظرفیت پر شد و کلید تازه‌ای آمد، کم‌استفاده‌ترین کلید از انتها حذف می‌شود تا جا باز شود.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 40
+      },
+      "claims": [
+        "lru-def"
+      ]
+    },
+    {
+      "title": "ظرفیت و محلی‌بودن",
+      "caption": "ظرفیت بیشتر و محلی‌بودن بالاتر، برخورد را بیشتر می‌کند.",
+      "narration": "اسلایدرها را حرکت بده: ظرفیت بزرگ‌تر و درخواست‌های محلی‌تر یعنی نرخ برخورد بالاتر. چالش را حل کن.",
+      "focus": [
+        "strip"
+      ],
+      "accents": [
+        "strip"
+      ],
+      "sim": {
+        "locality": 90
+      },
+      "claims": [
+        "lru-def"
+      ]
+    }
+  ],
+  "telemetry": [
+    {
+      "key": "hitRate",
+      "label": "نرخ برخورد",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "key": "hits",
+      "label": "برخورد",
+      "unit": null,
+      "decimals": 0
+    },
+    {
+      "key": "misses",
+      "label": "از دست رفته",
+      "unit": null,
+      "decimals": 0
+    },
+    {
+      "key": "evictions",
+      "label": "حذف‌ها",
+      "unit": null,
+      "decimals": 0
+    }
+  ],
+  "challenge": {
+    "prompt": "نرخ برخورد را به دست‌کم ۷۰٪ برسان.",
+    "output_key": "hitRate",
+    "target_min": 70,
+    "target_max": 100
+  },
+  "evidence": {
+    "claims": [
+      {
+        "id": "lru-def",
+        "text": "LRU evicts the least recently used entry when the cache is full; hits promote entries to most-recently-used.",
+        "source_title": "Standard cache replacement policy definition (teaching model)",
+        "source_url": null,
+        "excerpt_sha256": null,
+        "assumption": "Request trace is a deterministic teaching trace (240 requests, 8 keys, 3-key hot set), not measured workload data."
+      }
+    ],
+    "refresh_by": null,
+    "domain": "computer science"
+  }
+}

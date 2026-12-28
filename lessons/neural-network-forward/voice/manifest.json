@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "neural-network-forward",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 93972,
+  "total_duration_ms": 30306,
+  "embedded_estimate_bytes": 117465,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4198, "bytes": 13314, "bitrate_bps": 25372, "channels": 1, "sha256": "a28ce006da6341edd5e5f3066980ab42071fb4aa1808d337495f280fc0611de6"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4269, "bytes": 13095, "bitrate_bps": 24539, "channels": 1, "sha256": "1cc6eb1595ff26b4eea69430f21af5b176375c316ef23eab6fd30f664fe08869"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 6352, "bytes": 19316, "bitrate_bps": 24327, "channels": 1, "sha256": "f1e96fb8741ec655bdbafa12e379e96a78d324db8f7ca97d2c653382848b9c20"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5074, "bytes": 15799, "bitrate_bps": 24909, "channels": 1, "sha256": "975b165239d5c47e8c23d90fdb760f39415936507fd26093745b833060bbe073"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5532, "bytes": 17082, "bitrate_bps": 24702, "channels": 1, "sha256": "4ec812376056a58b6e138abdf35a4a2a6768b8ccd9f4a16586c77c3e2e29ebba"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 4881, "bytes": 15366, "bitrate_bps": 25185, "channels": 1, "sha256": "7f0397aa574fd8da0a09cbb842ce0a9fe778408c9bf73b89f2bb6d36c431651f"}
+  ]
+}

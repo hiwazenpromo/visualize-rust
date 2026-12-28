@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "orbit-gravity",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 75426,
+  "total_duration_ms": 24118,
+  "embedded_estimate_bytes": 94285,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4511, "bytes": 14102, "bitrate_bps": 25009, "channels": 1, "sha256": "d4c7ddbf1aaaca486149c3bb8b81d0bd885c90828e5f7cf8eaa0be9b110b0f79"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 3635, "bytes": 11478, "bitrate_bps": 25261, "channels": 1, "sha256": "eb44181d46c50fae0543a53e36ac9f33e378e96e43fc2fe833fe79e5b69e485b"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 3039, "bytes": 9775, "bitrate_bps": 25732, "channels": 1, "sha256": "c6261015799d89b40b711e511939ddea03ec40c937268ebbeea1d938bed22bf0"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 3247, "bytes": 10249, "bitrate_bps": 25251, "channels": 1, "sha256": "eba67eb5be7435586029c488f7df45d0a73d94440e739918bdbad5db93f0586e"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5917, "bytes": 18273, "bitrate_bps": 24705, "channels": 1, "sha256": "808f092588d9fef28c6884b8b6300b27b4862c395af1b884cbed203c6672fa3a"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 3769, "bytes": 11549, "bitrate_bps": 24513, "channels": 1, "sha256": "56ad9a2d5bb618e48535f1417aeeea4d2a99de009cbf8f3f4585f71d3f0e254f"}
+  ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "neural-network-forward",
+ "lang": "en",
+ "topic": "Inside one neuron",
+ "about": "Explain a sigmoid neuron's activation from input and weight.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "inputX",
+   "label": "Input",
+   "min": -5,
+   "max": 5,
+   "step": 0.1,
+   "default": 1,
+   "unit": "x",
+   "stops": []
+  },
+  {
+   "id": "weight",
+   "label": "Weight",
+   "min": -3,
+   "max": 3,
+   "step": 0.1,
+   "default": 2,
+   "unit": "w",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Inhibitory weight",
+   "values": {
+    "weight": -2
+   }
+  },
+  {
+   "name": "Strong weight",
+   "values": {
+    "weight": 3
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Input arrives",
+   "caption": "The neuron receives a numeric input signal.",
+   "narration": "The neuron receives a numeric input signal.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Weight scales it",
+   "caption": "The weight amplifies or flips the input.",
+   "narration": "The weight amplifies or flips the input.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Bias shifts",
+   "caption": "A fixed bias of -1 sets the activation threshold.",
+   "narration": "A fixed bias of -1 sets the activation threshold.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Sigmoid squashes",
+   "caption": "The sigmoid maps any sum into 0 to 1.",
+   "narration": "The sigmoid maps any sum into 0 to 1.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Saturation flattens",
+   "caption": "Extreme sums pin the output near 0 or 1.",
+   "narration": "Extreme sums pin the output near 0 or 1.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Networks stack these",
+   "caption": "Layers of such neurons learn complex functions.",
+   "narration": "Layers of such neurons learn complex functions.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "activation",
+   "label": "Activation",
+   "unit": "y",
+   "decimals": 3
+  },
+  {
+   "key": "preActivation",
+   "label": "Weighted sum",
+   "unit": "z",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Drive the activation to at least 0.95.",
+  "output_key": "activation",
+  "target_min": 0.95,
+  "target_max": 1
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Single neuron z = w x - 1 (bias -1), activation y = 1/(1 + e^(-z)).",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "One sigmoid unit, bias fixed at -1. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

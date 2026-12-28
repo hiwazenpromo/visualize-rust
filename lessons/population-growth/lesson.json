@@ -1,0 +1,158 @@
+{
+ "slug": "population-growth",
+ "lang": "en",
+ "topic": "How populations level off",
+ "about": "Explain logistic growth toward a carrying capacity.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "growthRatePct",
+   "label": "Growth rate",
+   "min": 1,
+   "max": 50,
+   "step": 1,
+   "default": 10,
+   "unit": "%",
+   "stops": []
+  },
+  {
+   "id": "years",
+   "label": "Years",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 20,
+   "unit": "yr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow growth",
+   "values": {
+    "growthRatePct": 3
+   }
+  },
+  {
+   "name": "Fast growth",
+   "values": {
+    "growthRatePct": 25
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Exponential start",
+   "caption": "With room to spare, growth compounds exponentially.",
+   "narration": "With room to spare, growth compounds exponentially.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Resources pinch",
+   "caption": "Food and space per individual shrink as numbers rise.",
+   "narration": "Food and space per individual shrink as numbers rise.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Curve bends",
+   "caption": "Growth slows as population nears carrying capacity.",
+   "narration": "Growth slows as population nears carrying capacity.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Capacity is a ceiling",
+   "caption": "The environment sustains about 10000 here.",
+   "narration": "The environment sustains about 10000 here.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "S-shape emerges",
+   "caption": "Slow, fast, then slow again: the logistic S-curve.",
+   "narration": "Slow, fast, then slow again: the logistic S-curve.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Rate sets timing",
+   "caption": "Higher growth rate reaches the ceiling sooner.",
+   "narration": "Higher growth rate reaches the ceiling sooner.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "population",
+   "label": "Population",
+   "unit": "individuals",
+   "decimals": 0
+  },
+  {
+   "key": "pctOfCapacity",
+   "label": "Of capacity",
+   "unit": "%",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Grow the population to at least 9000.",
+  "output_key": "population",
+  "target_min": 9000,
+  "target_max": 10000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Logistic N(t) = K/(1 + ((K-N0)/N0) e^(-rt)) with K = 10000 and N0 = 100.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Fixed carrying capacity, no migration. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

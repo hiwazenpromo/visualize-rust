@@ -1,0 +1,158 @@
+{
+ "slug": "quantum-superposition",
+ "lang": "en",
+ "topic": "Qubits in superposition",
+ "about": "Explain measurement probabilities from the qubit state angle.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "thetaDeg",
+   "label": "State angle",
+   "min": 0,
+   "max": 180,
+   "step": 1,
+   "default": 60,
+   "unit": "deg",
+   "stops": []
+  },
+  {
+   "id": "measurements",
+   "label": "Measurements",
+   "min": 10,
+   "max": 10000,
+   "step": 10,
+   "default": 1000,
+   "unit": "shots",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Equal superposition",
+   "values": {
+    "thetaDeg": 90
+   }
+  },
+  {
+   "name": "Mostly one",
+   "values": {
+    "thetaDeg": 150
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Qubit holds both",
+   "caption": "A qubit state blends 0 and 1 before measurement.",
+   "narration": "A qubit state blends 0 and 1 before measurement.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Angle sets the blend",
+   "caption": "The state angle controls each outcome's share.",
+   "narration": "The state angle controls each outcome's share.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Born rule squares",
+   "caption": "Probabilities are squared amplitudes: sin squared of half-angle.",
+   "narration": "Probabilities are squared amplitudes: sin squared of half-angle.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Measurement collapses",
+   "caption": "Measuring forces a single definite outcome.",
+   "narration": "Measuring forces a single definite outcome.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Shots reveal odds",
+   "caption": "Many measurements trace out the probabilities.",
+   "narration": "Many measurements trace out the probabilities.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Equal means coin flip",
+   "caption": "At 90 degrees outcomes are fifty-fifty.",
+   "narration": "At 90 degrees outcomes are fifty-fifty.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "probOnePct",
+   "label": "Chance of 1",
+   "unit": "%",
+   "decimals": 1
+  },
+  {
+   "key": "expectedOnes",
+   "label": "Expected ones",
+   "unit": "count",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Raise the chance of measuring 1 to at least 90 percent.",
+  "output_key": "probOnePct",
+  "target_min": 90,
+  "target_max": 100
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Qubit cos(theta/2)|0> + sin(theta/2)|1>: P(1) = sin^2(theta/2) by the Born rule.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Ideal qubit, no decoherence or gate error. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

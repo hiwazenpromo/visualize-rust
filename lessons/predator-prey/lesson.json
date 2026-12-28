@@ -1,0 +1,164 @@
+{
+ "slug": "predator-prey",
+ "lang": "en",
+ "topic": "Why predator numbers cycle",
+ "about": "Explain Lotka-Volterra equilibria from prey birth and predator death rates.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "preyBirthRate",
+   "label": "Prey birth rate",
+   "min": 0.1,
+   "max": 2,
+   "step": 0.1,
+   "default": 1.0,
+   "unit": "/yr",
+   "stops": []
+  },
+  {
+   "id": "predatorDeathRate",
+   "label": "Predator death rate",
+   "min": 0.1,
+   "max": 2,
+   "step": 0.1,
+   "default": 0.5,
+   "unit": "/yr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Productive prey",
+   "values": {
+    "preyBirthRate": 1.5
+   }
+  },
+  {
+   "name": "Hungry predators",
+   "values": {
+    "predatorDeathRate": 1.0
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Prey multiply",
+   "caption": "Without predators prey grow exponentially.",
+   "narration": "Without predators prey grow exponentially.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Predators feast",
+   "caption": "More prey means predators breed faster.",
+   "narration": "More prey means predators breed faster.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Prey crash",
+   "caption": "Too many predators drive prey down.",
+   "narration": "Too many predators drive prey down.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Predators starve",
+   "caption": "Scarce prey then starves the predators.",
+   "narration": "Scarce prey then starves the predators.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Cycle repeats",
+   "caption": "The chase produces endless population cycles.",
+   "narration": "The chase produces endless population cycles.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Equilibrium balances",
+   "caption": "At equilibrium births exactly offset deaths for both.",
+   "narration": "At equilibrium births exactly offset deaths for both.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "equilibriumPrey",
+   "label": "Equilibrium prey",
+   "unit": "prey",
+   "decimals": 0
+  },
+  {
+   "key": "equilibriumPredators",
+   "label": "Equilibrium predators",
+   "unit": "predators",
+   "decimals": 0
+  },
+  {
+   "key": "cyclePeriodYears",
+   "label": "Cycle period",
+   "unit": "yr",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Raise equilibrium prey to at least 100.",
+  "output_key": "equilibriumPrey",
+  "target_min": 100,
+  "target_max": 300
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Lotka-Volterra dx/dt = a x - b x y, dy/dt = d x y - g y; equilibrium x* = g/d, y* = a/b with b = 0.02, d = 0.01; period approx 2pi/sqrt(a g).",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Classic two-species model, fixed interaction coefficients. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

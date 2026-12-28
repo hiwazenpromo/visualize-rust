@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "predator-prey",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 74953,
+  "total_duration_ms": 24035,
+  "embedded_estimate_bytes": 93695,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4288, "bytes": 13282, "bitrate_bps": 24779, "channels": 1, "sha256": "b6f024cbc4e82485e9d6ce9943641b91db6ab84a4b5c276e385808a98029c4ce"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 3516, "bytes": 11098, "bitrate_bps": 25251, "channels": 1, "sha256": "8816ac94aa3de6951bb1a2b7403f7161698a23c7bfac6f5b8e18b3ed4df7c659"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 2967, "bytes": 9389, "bitrate_bps": 25315, "channels": 1, "sha256": "c8341a7cef2057554959bc3adf3f46e945679a6dd003af5d8a318da8da5e7b96"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 3224, "bytes": 10110, "bitrate_bps": 25086, "channels": 1, "sha256": "47fdbf0f63bc543ae633bfb2706aac4efb378d1a59cd634566827afadd1c6024"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 4331, "bytes": 13475, "bitrate_bps": 24890, "channels": 1, "sha256": "acf394a8f9dda8d6ff93fc4e55473a2bab334759a6da91041b4dbc2f6b681419"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5709, "bytes": 17599, "bitrate_bps": 24661, "channels": 1, "sha256": "a84ff7ea7eb5da83f3e1c673319fc36416f69793c2d9713988608376aecb81f9"}
+  ]
+}

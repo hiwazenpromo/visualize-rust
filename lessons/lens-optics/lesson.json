@@ -1,0 +1,159 @@
+{
+ "slug": "lens-optics",
+ "lang": "en",
+ "topic": "How lenses form images",
+ "about": "Explain image distance and magnification with the thin-lens equation.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "focalCm",
+   "label": "Focal length",
+   "min": 5,
+   "max": 50,
+   "step": 0.5,
+   "default": 10,
+   "unit": "cm",
+   "stops": []
+  },
+  {
+   "id": "objectCm",
+   "label": "Object distance",
+   "min": 6,
+   "max": 100,
+   "step": 1,
+   "default": 30,
+   "unit": "cm",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wide lens",
+   "values": {
+    "focalCm": 8
+   }
+  },
+  {
+   "name": "Portrait lens",
+   "values": {
+    "focalCm": 25,
+    "objectCm": 60
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Light bends",
+   "caption": "A convex lens bends parallel rays through its focal point.",
+   "narration": "A convex lens bends parallel rays through its focal point.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Object beyond focus",
+   "caption": "Objects beyond the focal point form real inverted images.",
+   "narration": "Objects beyond the focal point form real inverted images.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Thin-lens equation",
+   "caption": "Reciprocals of focal, object and image distances balance.",
+   "narration": "Reciprocals of focal, object and image distances balance.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Closer means bigger",
+   "caption": "Moving the object nearer pushes the image farther and larger.",
+   "narration": "Moving the object nearer pushes the image farther and larger.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Magnification signs",
+   "caption": "Negative magnification means the image is upside down.",
+   "narration": "Negative magnification means the image is upside down.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Cameras exploit it",
+   "caption": "Sensors sit exactly where the sharp image forms.",
+   "narration": "Sensors sit exactly where the sharp image forms.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "imageCm",
+   "label": "Image distance",
+   "unit": "cm",
+   "decimals": 1
+  },
+  {
+   "key": "magnification",
+   "label": "Magnification",
+   "unit": "x",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach magnification of -1 or stronger.",
+  "output_key": "magnification",
+  "target_min": -20,
+  "target_max": -1
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Thin lens 1/f = 1/do + 1/di, magnification m = -di/do.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Thin lens, real-image regime (object beyond focal point). Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

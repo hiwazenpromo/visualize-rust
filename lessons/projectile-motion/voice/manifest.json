@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "projectile-motion",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 102220,
+  "total_duration_ms": 32994,
+  "embedded_estimate_bytes": 127775,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 5783, "bytes": 17888, "bitrate_bps": 24745, "channels": 1, "sha256": "85b9fc15fc51fda289cd47ca6a324228d1dcc6b55794c0a9b83d39c174327a18"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 5277, "bytes": 16339, "bitrate_bps": 24770, "channels": 1, "sha256": "fe0798c141a0b2a2fd36380887603ff7597282585cee259baf06da9f31edc51d"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 6184, "bytes": 19329, "bitrate_bps": 25005, "channels": 1, "sha256": "d83a0481f8a2195b055d197275dc46c371f73e4d108b95ea4ceded4cd0adb5b3"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 6555, "bytes": 19989, "bitrate_bps": 24395, "channels": 1, "sha256": "ae0e21cdfb77af0606310aeb0ac3227702790a36573f4ee8a08b4ea0ac189755"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 3854, "bytes": 12209, "bitrate_bps": 25343, "channels": 1, "sha256": "9273aa79c1d73fa051e6204a131ac73d13cb6e8e449e2fb1bf9a346a04055296"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5341, "bytes": 16466, "bitrate_bps": 24663, "channels": 1, "sha256": "28259c8bdab2e3f563e6d5a566944f112344238d7ab6124cbc63a38fbd4e6716"}
+  ]
+}
