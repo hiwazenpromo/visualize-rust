@@ -1,0 +1,12 @@
+/target
+/dist-web/*.wasm
+/dist-web/*.js
+/dist-web/*.d.ts
+*.pdb
+.DS_Store
+/dist-web/
+
+lessons/*/dist/
+lessons/*/shots/
+bench/mobile-vm-verdict.json
+bench/mobile-vm-log.jsonl

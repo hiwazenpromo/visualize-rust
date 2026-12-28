@@ -1,0 +1,108 @@
+# AUDIT-PASSES — 100 structured audit passes (re-run 2026-12-27, residual-completion round)
+
+20 lenses x 5 rotating slices (seed = slice offset). Each pass: real
+automated checks over its slice; counts are exact grep hits reviewed
+against the fix state. Zero-finding passes logged as such.
+
+- Pass   1 [panic-surface seed 0] files=19 hits=55 e.g. crates/viz-cli/src/ingest.rs:589, crates/viz-cli/src/ingest.rs:643, crates/viz-cli/src/ingest.rs:1205
+- Pass   2 [unsafe-blocks seed 0] files=19 hits=5 e.g. crates/viz-player/src/lib.rs:21, crates/viz-player/src/lib.rs:22, crates/viz-player/src/lib.rs:24
+- Pass   3 [indexing-untrusted seed 0] files=19 hits=14 e.g. crates/viz-cli/src/ingest.rs:286, crates/viz-cli/src/ingest.rs:324, crates/viz-cli/src/ingest.rs:325
+- Pass   4 [allocation-unbounded seed 0] files=19 hits=18 e.g. crates/viz-cli/src/ingest.rs:48, crates/viz-cli/src/ingest.rs:411, crates/viz-cli/src/ingest.rs:818
+- Pass   5 [error-swallowing seed 0] files=19 hits=41 e.g. crates/viz-cli/examples/audit_scenarios.rs:575, crates/viz-cli/examples/audit_scenarios.rs:580, crates/viz-cli/examples/audit_scenarios.rs:584
+- Pass   6 [injection-sinks seed 0] files=19 hits=18 e.g. crates/viz-cli/examples/audit_scenarios.rs:1421, crates/viz-cli/src/ingest.rs:401, crates/viz-cli/src/ingest.rs:1790
+- Pass   7 [path-handling seed 0] files=19 hits=75 e.g. crates/viz-cli/examples/audit_scenarios.rs:601, crates/viz-cli/src/ingest.rs:172, crates/viz-cli/src/ingest.rs:231
+- Pass   8 [float-nan seed 0] files=19 hits=95 e.g. crates/viz-cli/examples/audit_scenarios.rs:33, crates/viz-cli/examples/audit_scenarios.rs:628, crates/viz-cli/examples/audit_scenarios.rs:691
+- Pass   9 [recursion seed 0] files=19 hits=0 e.g. none
+- Pass  10 [todo-markers seed 0] files=19 hits=7 e.g. crates/viz-cli/src/main.rs:361, crates/viz-cli/src/main.rs:362, crates/viz-cli/src/main.rs:372
+- Pass  11 [hardcoded-secrets seed 0] files=19 hits=0 e.g. none
+- Pass  12 [external-urls seed 0] files=19 hits=8 e.g. crates/viz-cli/src/ingest.rs:1877, crates/viz-cli/src/main.rs:723, crates/viz-cli/src/main.rs:724
+- Pass  13 [clone-churn seed 0] files=19 hits=100 e.g. crates/viz-cli/examples/audit_scenarios.rs:634, crates/viz-cli/examples/audit_scenarios.rs:641, crates/viz-cli/examples/audit_scenarios.rs:729
+- Pass  14 [public-api-surface seed 0] files=19 hits=82 e.g. crates/viz-cli/src/ingest.rs:20, crates/viz-cli/src/ingest.rs:33, crates/viz-cli/src/ingest.rs:189
+- Pass  15 [test-coverage-markers seed 0] files=19 hits=64 e.g. crates/viz-cli/src/ingest.rs:1761, crates/viz-cli/src/ingest.rs:1771, crates/viz-cli/src/ingest.rs:1783
+- Pass  16 [docs-claims seed 0] files=19 hits=42 e.g. crates/viz-cli/examples/audit_scenarios.rs:1361, crates/viz-cli/examples/audit_scenarios.rs:1440, crates/viz-cli/src/ingest.rs:9
+- Pass  17 [i18n-rtl seed 0] files=19 hits=109 e.g. crates/viz-cli/examples/audit_scenarios.rs:12, crates/viz-cli/examples/audit_scenarios.rs:877, crates/viz-cli/examples/audit_scenarios.rs:878
+- Pass  18 [phone-budget seed 0] files=19 hits=31 e.g. crates/viz-cli/src/main.rs:8, crates/viz-cli/src/main.rs:19, crates/viz-cli/src/main.rs:36
+- Pass  19 [error-messages seed 0] files=19 hits=77 e.g. crates/viz-cli/src/ingest.rs:40, crates/viz-cli/src/ingest.rs:42, crates/viz-cli/src/ingest.rs:48
+- Pass  20 [dead-code-allow seed 0] files=19 hits=12 e.g. crates/viz-geometry/src/lib.rs:10, crates/viz-render/src/hud.rs:29, crates/viz-render/src/hud.rs:549
+- Pass  21 [panic-surface seed 1] files=19 hits=64 e.g. crates/viz-cli/src/ingest.rs:589, crates/viz-cli/src/ingest.rs:643, crates/viz-cli/src/ingest.rs:1205
+- Pass  22 [unsafe-blocks seed 1] files=19 hits=5 e.g. crates/viz-player/src/lib.rs:21, crates/viz-player/src/lib.rs:22, crates/viz-player/src/lib.rs:24
+- Pass  23 [indexing-untrusted seed 1] files=19 hits=14 e.g. crates/viz-cli/src/ingest.rs:286, crates/viz-cli/src/ingest.rs:324, crates/viz-cli/src/ingest.rs:325
+- Pass  24 [allocation-unbounded seed 1] files=19 hits=18 e.g. crates/viz-cli/src/ingest.rs:48, crates/viz-cli/src/ingest.rs:411, crates/viz-cli/src/ingest.rs:818
+- Pass  25 [error-swallowing seed 1] files=19 hits=37 e.g. crates/viz-cli/examples/audit_scenarios.rs:575, crates/viz-cli/examples/audit_scenarios.rs:580, crates/viz-cli/examples/audit_scenarios.rs:584
+- Pass  26 [injection-sinks seed 1] files=19 hits=18 e.g. crates/viz-cli/examples/audit_scenarios.rs:1421, crates/viz-cli/src/ingest.rs:401, crates/viz-cli/src/ingest.rs:1790
+- Pass  27 [path-handling seed 1] files=19 hits=57 e.g. crates/viz-cli/examples/audit_scenarios.rs:601, crates/viz-cli/src/ingest.rs:172, crates/viz-cli/src/ingest.rs:231
+- Pass  28 [float-nan seed 1] files=19 hits=100 e.g. crates/viz-cli/examples/audit_scenarios.rs:33, crates/viz-cli/examples/audit_scenarios.rs:628, crates/viz-cli/examples/audit_scenarios.rs:691
+- Pass  29 [recursion seed 1] files=19 hits=0 e.g. none
+- Pass  30 [todo-markers seed 1] files=19 hits=1 e.g. crates/viz-compiler/src/lib.rs:275
+- Pass  31 [hardcoded-secrets seed 1] files=19 hits=0 e.g. none
+- Pass  32 [external-urls seed 1] files=19 hits=6 e.g. crates/viz-cli/src/ingest.rs:1877, crates/viz-cli/tests/cli.rs:118, crates/viz-compiler/src/lib.rs:364
+- Pass  33 [clone-churn seed 1] files=19 hits=72 e.g. crates/viz-cli/examples/audit_scenarios.rs:634, crates/viz-cli/examples/audit_scenarios.rs:641, crates/viz-cli/examples/audit_scenarios.rs:729
+- Pass  34 [public-api-surface seed 1] files=19 hits=73 e.g. crates/viz-cli/src/ingest.rs:20, crates/viz-cli/src/ingest.rs:33, crates/viz-cli/src/ingest.rs:189
+- Pass  35 [test-coverage-markers seed 1] files=19 hits=67 e.g. crates/viz-cli/src/ingest.rs:1761, crates/viz-cli/src/ingest.rs:1771, crates/viz-cli/src/ingest.rs:1783
+- Pass  36 [docs-claims seed 1] files=19 hits=35 e.g. crates/viz-cli/examples/audit_scenarios.rs:1361, crates/viz-cli/examples/audit_scenarios.rs:1440, crates/viz-cli/src/ingest.rs:9
+- Pass  37 [i18n-rtl seed 1] files=19 hits=106 e.g. crates/viz-cli/examples/audit_scenarios.rs:12, crates/viz-cli/examples/audit_scenarios.rs:877, crates/viz-cli/examples/audit_scenarios.rs:878
+- Pass  38 [phone-budget seed 1] files=19 hits=17 e.g. crates/viz-cli/tests/cli.rs:135, crates/viz-render/src/hud.rs:12, crates/viz-render/src/lib.rs:68
+- Pass  39 [error-messages seed 1] files=19 hits=62 e.g. crates/viz-cli/src/ingest.rs:40, crates/viz-cli/src/ingest.rs:42, crates/viz-cli/src/ingest.rs:48
+- Pass  40 [dead-code-allow seed 1] files=19 hits=13 e.g. crates/viz-geometry/src/lib.rs:10, crates/viz-render/src/egui_ui.rs:280, crates/viz-render/src/hud.rs:29
+- Pass  41 [panic-surface seed 2] files=18 hits=53 e.g. crates/viz-cli/src/ingest.rs:589, crates/viz-cli/src/ingest.rs:643, crates/viz-cli/src/ingest.rs:1205
+- Pass  42 [unsafe-blocks seed 2] files=18 hits=5 e.g. crates/viz-player/src/lib.rs:21, crates/viz-player/src/lib.rs:22, crates/viz-player/src/lib.rs:24
+- Pass  43 [indexing-untrusted seed 2] files=18 hits=14 e.g. crates/viz-cli/src/ingest.rs:286, crates/viz-cli/src/ingest.rs:324, crates/viz-cli/src/ingest.rs:325
+- Pass  44 [allocation-unbounded seed 2] files=18 hits=22 e.g. crates/viz-cli/src/ingest.rs:48, crates/viz-cli/src/ingest.rs:411, crates/viz-cli/src/ingest.rs:818
+- Pass  45 [error-swallowing seed 2] files=18 hits=33 e.g. crates/viz-cli/examples/audit_scenarios.rs:575, crates/viz-cli/examples/audit_scenarios.rs:580, crates/viz-cli/examples/audit_scenarios.rs:584
+- Pass  46 [injection-sinks seed 2] files=18 hits=10 e.g. crates/viz-cli/examples/audit_scenarios.rs:1421, crates/viz-cli/src/ingest.rs:401, crates/viz-cli/src/ingest.rs:1790
+- Pass  47 [path-handling seed 2] files=18 hits=94 e.g. crates/viz-cli/examples/audit_scenarios.rs:601, crates/viz-cli/src/ingest.rs:172, crates/viz-cli/src/ingest.rs:231
+- Pass  48 [float-nan seed 2] files=18 hits=90 e.g. crates/viz-cli/examples/audit_scenarios.rs:33, crates/viz-cli/examples/audit_scenarios.rs:628, crates/viz-cli/examples/audit_scenarios.rs:691
+- Pass  49 [recursion seed 2] files=18 hits=0 e.g. none
+- Pass  50 [todo-markers seed 2] files=18 hits=7 e.g. crates/viz-cli/src/main.rs:361, crates/viz-cli/src/main.rs:362, crates/viz-cli/src/main.rs:372
+- Pass  51 [hardcoded-secrets seed 2] files=18 hits=0 e.g. none
+- Pass  52 [external-urls seed 2] files=18 hits=7 e.g. crates/viz-cli/src/ingest.rs:1877, crates/viz-cli/src/main.rs:723, crates/viz-cli/src/main.rs:724
+- Pass  53 [clone-churn seed 2] files=18 hits=81 e.g. crates/viz-cli/examples/audit_scenarios.rs:634, crates/viz-cli/examples/audit_scenarios.rs:641, crates/viz-cli/examples/audit_scenarios.rs:729
+- Pass  54 [public-api-surface seed 2] files=18 hits=71 e.g. crates/viz-cli/src/ingest.rs:20, crates/viz-cli/src/ingest.rs:33, crates/viz-cli/src/ingest.rs:189
+- Pass  55 [test-coverage-markers seed 2] files=18 hits=66 e.g. crates/viz-cli/src/ingest.rs:1761, crates/viz-cli/src/ingest.rs:1771, crates/viz-cli/src/ingest.rs:1783
+- Pass  56 [docs-claims seed 2] files=18 hits=43 e.g. crates/viz-cli/examples/audit_scenarios.rs:1361, crates/viz-cli/examples/audit_scenarios.rs:1440, crates/viz-cli/src/ingest.rs:9
+- Pass  57 [i18n-rtl seed 2] files=18 hits=76 e.g. crates/viz-cli/examples/audit_scenarios.rs:12, crates/viz-cli/examples/audit_scenarios.rs:877, crates/viz-cli/examples/audit_scenarios.rs:878
+- Pass  58 [phone-budget seed 2] files=18 hits=22 e.g. crates/viz-cli/src/main.rs:8, crates/viz-cli/src/main.rs:19, crates/viz-cli/src/main.rs:36
+- Pass  59 [error-messages seed 2] files=18 hits=101 e.g. crates/viz-cli/src/ingest.rs:40, crates/viz-cli/src/ingest.rs:42, crates/viz-cli/src/ingest.rs:48
+- Pass  60 [dead-code-allow seed 2] files=18 hits=13 e.g. crates/viz-geometry/src/lib.rs:10, crates/viz-render/src/egui_ui.rs:280, crates/viz-render/src/hud.rs:29
+- Pass  61 [panic-surface seed 3] files=18 hits=28 e.g. crates/viz-core/src/i18n.rs:1347, crates/viz-core/src/i18n.rs:1352, crates/viz-core/src/i18n.rs:1360
+- Pass  62 [unsafe-blocks seed 3] files=18 hits=5 e.g. crates/viz-player/src/lib.rs:21, crates/viz-player/src/lib.rs:22, crates/viz-player/src/lib.rs:24
+- Pass  63 [indexing-untrusted seed 3] files=18 hits=7 e.g. crates/viz-player/src/lib.rs:112, crates/viz-player/src/lib.rs:113, crates/viz-render/src/hud.rs:668
+- Pass  64 [allocation-unbounded seed 3] files=18 hits=17 e.g. crates/viz-cli/src/main.rs:196, crates/viz-cli/src/main.rs:198, crates/viz-cli/src/main.rs:615
+- Pass  65 [error-swallowing seed 3] files=18 hits=33 e.g. crates/viz-cli/examples/audit_scenarios.rs:575, crates/viz-cli/examples/audit_scenarios.rs:580, crates/viz-cli/examples/audit_scenarios.rs:584
+- Pass  66 [injection-sinks seed 3] files=18 hits=9 e.g. crates/viz-cli/examples/audit_scenarios.rs:1421, crates/viz-player/src/turbofan.rs:213, crates/viz-player/src/turbofan.rs:237
+- Pass  67 [path-handling seed 3] files=18 hits=61 e.g. crates/viz-cli/examples/audit_scenarios.rs:601, crates/viz-cli/src/main.rs:208, crates/viz-cli/src/main.rs:209
+- Pass  68 [float-nan seed 3] files=18 hits=86 e.g. crates/viz-cli/examples/audit_scenarios.rs:33, crates/viz-cli/examples/audit_scenarios.rs:628, crates/viz-cli/examples/audit_scenarios.rs:691
+- Pass  69 [recursion seed 3] files=18 hits=0 e.g. none
+- Pass  70 [todo-markers seed 3] files=18 hits=6 e.g. crates/viz-cli/src/main.rs:361, crates/viz-cli/src/main.rs:362, crates/viz-cli/src/main.rs:372
+- Pass  71 [hardcoded-secrets seed 3] files=18 hits=0 e.g. none
+- Pass  72 [external-urls seed 3] files=18 hits=6 e.g. crates/viz-cli/src/main.rs:723, crates/viz-cli/src/main.rs:724, crates/viz-cli/src/main.rs:1367
+- Pass  73 [clone-churn seed 3] files=18 hits=95 e.g. crates/viz-cli/examples/audit_scenarios.rs:634, crates/viz-cli/examples/audit_scenarios.rs:641, crates/viz-cli/examples/audit_scenarios.rs:729
+- Pass  74 [public-api-surface seed 3] files=18 hits=55 e.g. crates/viz-core/src/i18n.rs:16, crates/viz-core/src/i18n.rs:95, crates/viz-core/src/i18n.rs:134
+- Pass  75 [test-coverage-markers seed 3] files=18 hits=45 e.g. crates/viz-cli/tests/cli.rs:30, crates/viz-cli/tests/cli.rs:43, crates/viz-cli/tests/cli.rs:114
+- Pass  76 [docs-claims seed 3] files=18 hits=33 e.g. crates/viz-cli/examples/audit_scenarios.rs:1361, crates/viz-cli/examples/audit_scenarios.rs:1440, crates/viz-cli/src/main.rs:72
+- Pass  77 [i18n-rtl seed 3] files=18 hits=117 e.g. crates/viz-cli/examples/audit_scenarios.rs:12, crates/viz-cli/examples/audit_scenarios.rs:877, crates/viz-cli/examples/audit_scenarios.rs:878
+- Pass  78 [phone-budget seed 3] files=18 hits=27 e.g. crates/viz-cli/src/main.rs:8, crates/viz-cli/src/main.rs:19, crates/viz-cli/src/main.rs:36
+- Pass  79 [error-messages seed 3] files=18 hits=77 e.g. crates/viz-cli/src/main.rs:98, crates/viz-cli/src/main.rs:121, crates/viz-cli/src/main.rs:126
+- Pass  80 [dead-code-allow seed 3] files=18 hits=6 e.g. crates/viz-render/src/egui_ui.rs:280, crates/viz-render/src/hud.rs:29, crates/viz-render/src/hud.rs:549
+- Pass  81 [panic-surface seed 4] files=18 hits=56 e.g. crates/viz-cli/src/ingest.rs:589, crates/viz-cli/src/ingest.rs:643, crates/viz-cli/src/ingest.rs:1205
+- Pass  82 [unsafe-blocks seed 4] files=18 hits=0 e.g. none
+- Pass  83 [indexing-untrusted seed 4] files=18 hits=7 e.g. crates/viz-cli/src/ingest.rs:286, crates/viz-cli/src/ingest.rs:324, crates/viz-cli/src/ingest.rs:325
+- Pass  84 [allocation-unbounded seed 4] files=18 hits=17 e.g. crates/viz-cli/src/ingest.rs:48, crates/viz-cli/src/ingest.rs:411, crates/viz-cli/src/ingest.rs:818
+- Pass  85 [error-swallowing seed 4] files=18 hits=40 e.g. crates/viz-cli/src/ingest.rs:53, crates/viz-cli/src/ingest.rs:434, crates/viz-cli/src/ingest.rs:437
+- Pass  86 [injection-sinks seed 4] files=18 hits=17 e.g. crates/viz-cli/src/ingest.rs:401, crates/viz-cli/src/ingest.rs:1790, crates/viz-cli/src/ingest.rs:1836
+- Pass  87 [path-handling seed 4] files=18 hits=93 e.g. crates/viz-cli/src/ingest.rs:172, crates/viz-cli/src/ingest.rs:231, crates/viz-cli/src/ingest.rs:279
+- Pass  88 [float-nan seed 4] files=18 hits=73 e.g. crates/viz-cli/src/ingest.rs:1148, crates/viz-cli/src/main.rs:196, crates/viz-cli/src/main.rs:967
+- Pass  89 [recursion seed 4] files=18 hits=0 e.g. none
+- Pass  90 [todo-markers seed 4] files=18 hits=7 e.g. crates/viz-cli/src/main.rs:361, crates/viz-cli/src/main.rs:362, crates/viz-cli/src/main.rs:372
+- Pass  91 [hardcoded-secrets seed 4] files=18 hits=0 e.g. none
+- Pass  92 [external-urls seed 4] files=18 hits=9 e.g. crates/viz-cli/src/ingest.rs:1877, crates/viz-cli/src/main.rs:723, crates/viz-cli/src/main.rs:724
+- Pass  93 [clone-churn seed 4] files=18 hits=72 e.g. crates/viz-cli/src/ingest.rs:95, crates/viz-cli/src/ingest.rs:100, crates/viz-cli/src/ingest.rs:113
+- Pass  94 [public-api-surface seed 4] files=18 hits=67 e.g. crates/viz-cli/src/ingest.rs:20, crates/viz-cli/src/ingest.rs:33, crates/viz-cli/src/ingest.rs:189
+- Pass  95 [test-coverage-markers seed 4] files=18 hits=54 e.g. crates/viz-cli/src/ingest.rs:1761, crates/viz-cli/src/ingest.rs:1771, crates/viz-cli/src/ingest.rs:1783
+- Pass  96 [docs-claims seed 4] files=18 hits=31 e.g. crates/viz-cli/src/ingest.rs:9, crates/viz-cli/src/main.rs:72, crates/viz-cli/src/main.rs:1207
+- Pass  97 [i18n-rtl seed 4] files=18 hits=68 e.g. crates/viz-cli/src/main.rs:31, crates/viz-cli/src/main.rs:45, crates/viz-cli/src/main.rs:47
+- Pass  98 [phone-budget seed 4] files=18 hits=31 e.g. crates/viz-cli/src/main.rs:8, crates/viz-cli/src/main.rs:19, crates/viz-cli/src/main.rs:36
+- Pass  99 [error-messages seed 4] files=18 hits=103 e.g. crates/viz-cli/src/ingest.rs:40, crates/viz-cli/src/ingest.rs:42, crates/viz-cli/src/ingest.rs:48
+- Pass 100 [dead-code-allow seed 4] files=18 hits=8 e.g. crates/viz-geometry/src/lib.rs:10, crates/viz-render/src/egui_ui.rs:280, crates/viz-render/src/lib.rs:820
+
+Total hits across 100 passes: 3892 (reviewed; see AUDIT-REPORT.md for disposition)

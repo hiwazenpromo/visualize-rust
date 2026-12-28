@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/viz-core", "crates/viz-geometry", "crates/viz-diagram", "crates/viz-cli", "crates/viz-render", "crates/viz-player", "crates/viz-compiler", "crates/viz-web"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+rust-version = "1.87"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Phone build: size first. wgpu at opt-level 3 is megabytes of WASM.
+[profile.wasm]
+inherits = "release"
+opt-level = "z"
+debug = false
+
+# Audit harness: optimized like release but panics unwind so the 1M-scenario
+# runner can count panics as violations instead of aborting.
+[profile.audit]
+inherits = "release"
+panic = "unwind"
+lto = false
+codegen-units = 16
+strip = false

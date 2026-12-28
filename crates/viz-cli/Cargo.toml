@@ -1,0 +1,24 @@
+[package]
+name = "viz-cli"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "visualize command: route, new, build, check, review, publish"
+
+[[bin]]
+name = "visualize"
+path = "src/main.rs"
+
+[dependencies]
+viz-core = { path = "../viz-core" }
+viz-player = { path = "../viz-player" }
+viz-compiler = { path = "../viz-compiler" }
+viz-render = { path = "../viz-render" }
+viz-diagram = { path = "../viz-diagram" }
+viz-geometry = { path = "../viz-geometry" }
+# Ingest (any-format -> lesson draft) is CLI-only: these never enter the
+# phone WASM player.
+miniz_oxide = { version = "0.9", default-features = false, features = ["with-alloc"] } # explicit minimum (round 123) # already locked via viz-compiler; native ZIP reader (round 15)
+fontdue = { version = "0.9", default-features = false, features = ["simd"] } # already locked via viz-render; font-coverage gate (round 121)
+
