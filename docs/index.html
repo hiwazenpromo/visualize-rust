@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visualize-Rust — visual lessons in 100% Rust</title>
+<meta name="description" content="Step-through visual lessons rendered with wgpu/WebGPU from Rust compiled to WebAssembly. One offline HTML file per lesson; works on phone and desktop.">
+<style>
+  :root{--paper:#f6f5f0;--ink:#111317;--muted:#5c5e63;--card:#fff;--line:#e2e0d8;--accent:#e67321}
+  @media (prefers-color-scheme:dark){:root{--paper:#111317;--ink:#f1f0ea;--muted:#a7a49b;--card:#1a1d22;--line:#2a2e35}}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:880px;margin:0 auto;padding:48px 20px 72px}
+  h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 10px}
+  .sub{color:var(--muted);font-size:18px;margin:0 0 8px}
+  .badges{color:var(--muted);font-size:14px;margin-bottom:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;display:block}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+  .card .body{padding:16px 18px}
+  .card h2{margin:0 0 6px;font-size:19px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .tag{display:inline-block;margin-top:12px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--muted)}
+  footer{margin-top:48px;color:var(--muted);font-size:14px}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Visualize-Rust</h1>
+  <p class="sub">Learn anything visually: a step-through lesson with a running model, live controls, narration captions, evidence and a practice challenge — in one offline HTML file.</p>
+  <p class="badges">100% Rust application code · wgpu / WebGPU with WebGL2 fallback · phone-first budgets (≤1.5 MB per lesson) · MIT</p>
+  <div class="grid">
+    <a class="card" href="lessons/acid-base-ph.html">
+      <div class="body">
+        <h2>How pH measures acidity</h2>
+        <p>Explain pH from mixing equal volumes of strong acid and base.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/attention.html">
+      <div class="body">
+        <h2>How transformer attention works</h2>
+        <p>Explain quadratic attention cost and heads.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.37 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/bayes-theorem.html">
+      <div class="body">
+        <h2>Why positive tests mislead</h2>
+        <p>Explain posterior probability from prevalence and false positives.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/binary-search.html">
+      <div class="body">
+        <h2>How binary search halves the hunt</h2>
+        <p>Explain logarithmic search on sorted data.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.34 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/blockchain-blocks.html">
+      <div class="body">
+        <h2>Why mining takes work</h2>
+        <p>Explain expected mining attempts from leading-zero bits and hash rate.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/compound-interest.html">
+      <div class="body">
+        <h2>How compound interest grows money</h2>
+        <p>Explain exponential growth and doubling.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/dna-replication.html">
+      <div class="body">
+        <h2>How DNA copies itself</h2>
+        <p>Explain polymerase speed and fidelity.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/doppler-effect.html">
+      <div class="body">
+        <h2>Why sirens change pitch</h2>
+        <p>Explain observed frequency from source speed toward the listener.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/greenhouse-effect.html">
+      <div class="body">
+        <h2>Why Earth is warm</h2>
+        <p>Explain equilibrium temperature from sunlight and albedo, plus greenhouse warming.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.38 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/hash-table.html">
+      <div class="body">
+        <h2>How hash tables stay fast</h2>
+        <p>Explain load factor and expected probes from items and buckets.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/heartbeat.html">
+      <div class="body">
+        <h2>How a heartbeat pumps blood</h2>
+        <p>Explain cardiac output from rate and stroke volume.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.40 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/ideal-gas.html">
+      <div class="body">
+        <h2>How gases push</h2>
+        <p>Explain pressure from temperature and volume with PV = nRT.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.38 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/immune-response.html">
+      <div class="body">
+        <h2>How immune clones expand</h2>
+        <p>Explain exponential clonal expansion from doubling time.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/inflation.html">
+      <div class="body">
+        <h2>How inflation erodes purchasing power</h2>
+        <p>Explain compounding price growth and real value.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/lens-optics.html">
+      <div class="body">
+        <h2>How lenses form images</h2>
+        <p>Explain image distance and magnification with the thin-lens equation.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.38 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/lru-cache.html">
+      <img src="assets/lru-cache-light.png" alt="How an LRU cache evicts">
+      <div class="body">
+        <h2>How an LRU cache evicts</h2>
+        <p>Least-recently-used eviction over a deterministic request trace; capacity and locality are yours to move.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.56 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/lru-cache-fa.html">
+      <img src="assets/lru-cache-fa-light.png" alt="کش LRU چطور حذف می‌کند؟">
+      <div class="body">
+        <h2>کش LRU چطور حذف می‌کند؟</h2>
+        <p>حذف کم‌استفاده‌ترین داده روی یک ردیف درخواست قطعی؛ ظرفیت و محلی‌بودن دست توست.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.45 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/mortgage-amortization.html">
+      <div class="body">
+        <h2>What a mortgage really costs</h2>
+        <p>Explain monthly payment and total interest from principal and rate.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/neural-network-forward.html">
+      <div class="body">
+        <h2>Inside one neuron</h2>
+        <p>Explain a sigmoid neuron&#39;s activation from input and weight.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/neuron-signal.html">
+      <div class="body">
+        <h2>How neurons hold charge</h2>
+        <p>Explain the potassium equilibrium potential with the Nernst equation.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.37 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/ohms-law.html">
+      <div class="body">
+        <h2>How Ohm&#39;s law governs circuits</h2>
+        <p>Explain voltage, current, resistance and power.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/orbit-gravity.html">
+      <div class="body">
+        <h2>How orbits are falling forever</h2>
+        <p>Explain orbital velocity and period.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.34 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/pendulum.html">
+      <div class="body">
+        <h2>How a pendulum keeps time</h2>
+        <p>Explain period from length and gravity.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.34 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/photosynthesis.html">
+      <div class="body">
+        <h2>How photosynthesis feeds the world</h2>
+        <p>Explain light and CO2 limits on plant growth.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.34 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/plate-tectonics.html">
+      <div class="body">
+        <h2>How continents drift</h2>
+        <p>Explain displacement from plate speed over geologic time.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.37 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/population-growth.html">
+      <div class="body">
+        <h2>How populations level off</h2>
+        <p>Explain logistic growth toward a carrying capacity.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/predator-prey.html">
+      <div class="body">
+        <h2>Why predator numbers cycle</h2>
+        <p>Explain Lotka-Volterra equilibria from prey birth and predator death rates.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.34 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/projectile-motion.html">
+      <div class="body">
+        <h2>How a projectile flies</h2>
+        <p>Explain range, height and flight time from launch speed and angle.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.37 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/quantum-superposition.html">
+      <div class="body">
+        <h2>Qubits in superposition</h2>
+        <p>Explain measurement probabilities from the qubit state angle.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/queueing-theory.html">
+      <div class="body">
+        <h2>Why queues explode</h2>
+        <p>Explain M/M/1 utilization and waiting time from arrival and service rates.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.38 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/recursion-tree.html">
+      <div class="body">
+        <h2>How recursion branches</h2>
+        <p>Explain total calls from branching factor and depth.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/relativity-time-dilation.html">
+      <div class="body">
+        <h2>Time slows at speed</h2>
+        <p>Explain gamma and traveler time from velocity as a fraction of light speed.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/series-parallel-circuits.html">
+      <div class="body">
+        <h2>Series versus parallel</h2>
+        <p>Explain equivalent resistance of two resistors in series and parallel.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.38 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/supply-chain-bullwhip.html">
+      <div class="body">
+        <h2>How orders whip upstream</h2>
+        <p>Explain order-variance amplification from lead time and forecast window.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/supply-demand.html">
+      <div class="body">
+        <h2>How supply and demand set prices</h2>
+        <p>Explain equilibrium, shortage and surplus.</p>
+        <span class="tag">Engine C · diagram</span>
+        <span class="tag">1.33 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/thermodynamics-heat-engine.html">
+      <div class="body">
+        <h2>The limit of engines</h2>
+        <p>Explain Carnot efficiency from hot and cold reservoir temperatures.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.35 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/turbofan.html">
+      <img src="assets/turbofan-light.png" alt="How a Jet Engine Works">
+      <div class="body">
+        <h2>How a Jet Engine Works</h2>
+        <p>High-bypass cutaway turbofan · Interactive 3D CAD studio</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.54 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/water-cycle.html">
+      <div class="body">
+        <h2>Where rainwater goes</h2>
+        <p>Explain how rainfall splits into runoff and infiltration.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.36 MB</span>
+      </div>
+    </a>
+    <a class="card" href="lessons/wave-interference.html">
+      <div class="body">
+        <h2>How waves interfere</h2>
+        <p>Explain double-slit fringe spacing from wavelength and screen distance.</p>
+        <span class="tag">Engine A · 3D spatial</span>
+        <span class="tag">1.37 MB</span>
+      </div>
+    </a>
+  </div>
+  <footer>A Rust rewrite and upgrade of <a href="https://github.com/Aaryan1524/Visualize">Aaryan1524/Visualize</a> (MIT). Source and install instructions are in the repository README.</footer>
+</main>
+<p style="text-align:center;padding:24px"><a href="https://github.com/hiwazenpromo/visualize-rust">⭐ Star Visualize-Rust on GitHub</a> · <a href="https://github.com/hiwazenpromo">Follow @hiwazenpromo</a> · Inspired by <a href="https://github.com/Aaryan1524/Visualize">Aaryan1524/Visualize</a> (MIT)</p></body>
+</html>
