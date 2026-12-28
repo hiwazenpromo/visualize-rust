@@ -1,0 +1,19 @@
+[package]
+name = "viz-web"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+viz-core = { path = "../viz-core" }
+viz-render = { path = "../viz-render", default-features = false }
+wgpu = { version = "31", default-features = false, features = ["webgpu", "webgl", "wgsl"] }
+wasm-bindgen = { version = "0.2", default-features = false, features = ["std"] } # explicit minimum (round 123)
+
+viz-player = { path = "../viz-player", default-features = false }
+wasm-bindgen-futures = { version = "0.4", default-features = false }
+js-sys = { version = "0.3", default-features = false }
+web-sys = { version = "0.3", default-features = false, features = ["Window", "Document", "Element", "HtmlCanvasElement", "console", "Performance", "PointerEvent", "MouseEvent", "WheelEvent", "EventTarget", "Location", "SpeechSynthesis", "SpeechSynthesisUtterance", "SpeechSynthesisVoice", "CanvasRenderingContext2d", "ImageData", "TextMetrics", "KeyboardEvent", "Storage", "MediaQueryList", "AudioContext", "AudioBuffer", "AudioBufferSourceNode", "AudioDestinationNode", "AudioNode", "AudioScheduledSourceNode"] }
