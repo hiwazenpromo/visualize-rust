@@ -1,0 +1,166 @@
+{
+ "slug": "series-parallel-circuits",
+ "lang": "en",
+ "topic": "Series versus parallel",
+ "about": "Explain equivalent resistance of two resistors in series and parallel.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "r1Ohm",
+   "label": "Resistor 1",
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "default": 10,
+   "unit": "ohm",
+   "stops": []
+  },
+  {
+   "id": "r2Ohm",
+   "label": "Resistor 2",
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "default": 20,
+   "unit": "ohm",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Equal pair",
+   "values": {
+    "r1Ohm": 10,
+    "r2Ohm": 10
+   }
+  },
+  {
+   "name": "Unequal pair",
+   "values": {
+    "r1Ohm": 10,
+    "r2Ohm": 90
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Series adds",
+   "caption": "In series the same current fights both resistors in turn.",
+   "narration": "In series the same current fights both resistors in turn.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Parallel splits",
+   "caption": "In parallel current splits between two paths.",
+   "narration": "In parallel current splits between two paths.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Parallel is smaller",
+   "caption": "Equivalent parallel resistance is below either resistor.",
+   "narration": "Equivalent parallel resistance is below either resistor.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Voltage shared or same",
+   "caption": "Series splits voltage; parallel gives each the full voltage.",
+   "narration": "Series splits voltage; parallel gives each the full voltage.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Current follows",
+   "caption": "Lower equivalent resistance draws more current at 12 volts.",
+   "narration": "Lower equivalent resistance draws more current at 12 volts.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Homes use parallel",
+   "caption": "Household wiring is parallel so devices run independently.",
+   "narration": "Household wiring is parallel so devices run independently.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "seriesOhms",
+   "label": "Series resistance",
+   "unit": "ohm",
+   "decimals": 1
+  },
+  {
+   "key": "parallelOhms",
+   "label": "Parallel resistance",
+   "unit": "ohm",
+   "decimals": 2
+  },
+  {
+   "key": "parallelCurrentA",
+   "label": "Parallel current at 12 V",
+   "unit": "A",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Get parallel resistance down to 2 ohm or less.",
+  "output_key": "parallelOhms",
+  "target_min": 0,
+  "target_max": 2
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Series Rs = R1 + R2; parallel 1/Rp = 1/R1 + 1/R2; current at 12 V is 12/Rp.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Ideal resistors, fixed 12 V supply for the current readout. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

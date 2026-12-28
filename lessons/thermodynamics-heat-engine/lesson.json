@@ -1,0 +1,159 @@
+{
+ "slug": "thermodynamics-heat-engine",
+ "lang": "en",
+ "topic": "The limit of engines",
+ "about": "Explain Carnot efficiency from hot and cold reservoir temperatures.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "hotK",
+   "label": "Hot reservoir",
+   "min": 300,
+   "max": 1200,
+   "step": 10,
+   "default": 600,
+   "unit": "K",
+   "stops": []
+  },
+  {
+   "id": "coldK",
+   "label": "Cold reservoir",
+   "min": 200,
+   "max": 600,
+   "step": 10,
+   "default": 300,
+   "unit": "K",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Steam plant",
+   "values": {
+    "hotK": 500,
+    "coldK": 300
+   }
+  },
+  {
+   "name": "High-temperature",
+   "values": {
+    "hotK": 1000
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Heat flows downhill",
+   "caption": "Engines take heat from hot and dump it to cold.",
+   "narration": "Engines take heat from hot and dump it to cold.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Some becomes work",
+   "caption": "Only part of the heat can become useful work.",
+   "narration": "Only part of the heat can become useful work.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Carnot sets the ceiling",
+   "caption": "No engine beats the Carnot efficiency limit.",
+   "narration": "No engine beats the Carnot efficiency limit.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Kelvin ratios rule",
+   "caption": "Efficiency depends on absolute temperature ratio.",
+   "narration": "Efficiency depends on absolute temperature ratio.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Hotter source helps",
+   "caption": "Raising hot temperature lifts the ceiling.",
+   "narration": "Raising hot temperature lifts the ceiling.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Waste heat is mandatory",
+   "caption": "Rejected heat is physics, not bad engineering.",
+   "narration": "Rejected heat is physics, not bad engineering.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "efficiencyPct",
+   "label": "Carnot efficiency",
+   "unit": "%",
+   "decimals": 1
+  },
+  {
+   "key": "rejectedPct",
+   "label": "Heat rejected",
+   "unit": "%",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a Carnot efficiency of at least 70 percent.",
+  "output_key": "efficiencyPct",
+  "target_min": 70,
+  "target_max": 100
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Carnot efficiency eta = 1 - Tc/Th with absolute temperatures; rejected share is Tc/Th.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Reversible ideal engine; cold side capped below hot side. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

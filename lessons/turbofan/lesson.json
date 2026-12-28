@@ -1,0 +1,210 @@
+{
+  "slug": "turbofan",
+  "topic": "How a Jet Engine Works",
+  "about": "High-bypass cutaway turbofan · Interactive 3D CAD studio",
+  "engine": "spatial",
+  "mode": "interactive",
+  "controls": [
+    {
+      "id": "throttlePct",
+      "label": "Throttle",
+      "min": 20,
+      "max": 100,
+      "step": 1,
+      "default": 85,
+      "unit": "%"
+    },
+    {
+      "id": "bypassRatio",
+      "label": "Bypass ratio",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 8,
+      "unit": ":1"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Airliner",
+      "values": {
+        "bypassRatio": 8
+      }
+    },
+    {
+      "name": "Fighter",
+      "values": {
+        "bypassRatio": 1
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": "Two air streams inside one cutaway",
+      "caption": "How does a turbofan push an aircraft forward? The fan divides the incoming air between a bypass duct and a central core.",
+      "narration": "How does a turbofan push an aircraft forward? The fan divides the incoming air between a bypass duct and a central core.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 85
+      },
+      "claims": [
+        "streams"
+      ]
+    },
+    {
+      "title": "Splitting incoming air into two paths",
+      "caption": "The bypass ratio compares the mass of air going around the core to the mass flowing through it in the same time. Try changing the ratio in Tune.",
+      "narration": "The bypass ratio compares the mass of air going around the core to the mass flowing through it in the same time. Try changing the ratio in Tune.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 85
+      },
+      "claims": [
+        "streams"
+      ]
+    },
+    {
+      "title": "Cool outer river vs blazing core jet",
+      "caption": "Both streams accelerate air backwards. Which one supplies more forward thrust in the airliner preset?",
+      "narration": "Both streams accelerate air backwards. Which one supplies more forward thrust in the airliner preset?",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 85
+      },
+      "claims": [
+        "streams"
+      ]
+    },
+    {
+      "title": "How the bypass ratio changes thrust",
+      "caption": "In the airliner preset, the model assigns eighty percent of the thrust to the fan. Change the bypass ratio to see how the split changes.",
+      "narration": "In the airliner preset, the model assigns eighty percent of the thrust to the fan. Change the bypass ratio to see how the split changes.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 85
+      },
+      "claims": [
+        "airliner"
+      ]
+    },
+    {
+      "title": "Compression and combustion",
+      "caption": "Inside the core, the compressor raises the pressure of the air. Fuel burns in the compressed air and the resulting hot gas expands through the turbines.",
+      "narration": "Inside the core, the compressor raises the pressure of the air. Fuel burns in the compressed air and the resulting hot gas expands through the turbines.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 100
+      },
+      "claims": [
+        "core"
+      ]
+    },
+    {
+      "title": "Hot exhaust powers the front fan",
+      "caption": "The turbines extract power from the hot gas. Shafts carry that power to the compressor and the front fan.",
+      "narration": "The turbines extract power from the hot gas. Shafts carry that power to the compressor and the front fan.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 100
+      },
+      "claims": [
+        "core"
+      ]
+    },
+    {
+      "title": "Compare modeled thrust shares",
+      "caption": "Compare the two presets. In this model the bypass ratio determines the split. Changing the throttle adjusts the total push. Try making the core contribute sixty-five percent.",
+      "narration": "Compare the two presets. In this model the bypass ratio determines the split. Changing the throttle adjusts the total push. Try making the core contribute sixty-five percent.",
+      "focus": [],
+      "accents": [],
+      "sim": {
+        "throttlePct": 85
+      },
+      "claims": [
+        "core-share"
+      ]
+    }
+  ],
+  "telemetry": [
+    {
+      "key": "bypassRatio",
+      "label": "Bypass",
+      "unit": ":1",
+      "decimals": 0
+    },
+    {
+      "key": "fanPushPct",
+      "label": "Fan push",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "key": "corePushPct",
+      "label": "Core jet",
+      "unit": "%",
+      "decimals": 0
+    },
+    {
+      "key": "squeezeFactor",
+      "label": "Squeeze",
+      "unit": "x",
+      "decimals": 0
+    },
+    {
+      "key": "turbineExtractPct",
+      "label": "To shaft",
+      "unit": "%",
+      "decimals": 0
+    }
+  ],
+  "challenge": {
+    "prompt": "Set bypass to 1:1 and raise throttle to at least 90% in Tune.",
+    "output_key": "challengeCorePct",
+    "target_min": 65,
+    "target_max": 65
+  },
+  "evidence": {
+    "claims": [
+      {
+        "id": "streams",
+        "text": "The bypass ratio compares mass flow around the core with mass flow through it.",
+        "source_title": "NASA Glenn · Turbofan Engine",
+        "source_url": "https://www.grc.nasa.gov/www/k-12/BGP/aturbf.html",
+        "excerpt_sha256": "ba72ace1e2a2ecb837ea50abec9d81740a5f527b7c1123f7f4f4c37d77dc746a",
+        "assumption": null
+      },
+      {
+        "id": "airliner",
+        "text": "At the airliner preset the fan contributes 80% of the model's thrust.",
+        "source_title": "Illustrative teaching curve (simulated)",
+        "source_url": null,
+        "excerpt_sha256": "simulated",
+        "assumption": "100b / (b + 1.86 + 0.018(b-1)), rounded. Illustrative fit."
+      },
+      {
+        "id": "core",
+        "text": "The compressor raises air pressure. Turbines extract power from the hot gas to drive the compressor and fan.",
+        "source_title": "NASA Glenn · Jet engine operation",
+        "source_url": "https://www.grc.nasa.gov/www/k-12/BGP/turbth.html",
+        "excerpt_sha256": "129ee8f5b81618d50d4c151d3769e049140acd1d5b1b26bb2e9f08e67ec1cba1",
+        "assumption": "Compression factor 30 at full throttle is illustrative."
+      },
+      {
+        "id": "core-share",
+        "text": "At 1:1 bypass and at least 90% throttle, the model assigns 65% of thrust to the core.",
+        "source_title": "Illustrative teaching curve (simulated)",
+        "source_url": null,
+        "excerpt_sha256": "simulated",
+        "assumption": "Sliders do not predict performance for a particular aircraft."
+      }
+    ],
+    "refresh_by": "2027-12-12",
+    "domain": "turbofan-split"
+  }
+}

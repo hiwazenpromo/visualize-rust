@@ -1,0 +1,164 @@
+{
+ "slug": "queueing-theory",
+ "lang": "en",
+ "topic": "Why queues explode",
+ "about": "Explain M/M/1 utilization and waiting time from arrival and service rates.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "arrivalPerHour",
+   "label": "Arrivals",
+   "min": 1,
+   "max": 95,
+   "step": 1,
+   "default": 40,
+   "unit": "/h",
+   "stops": []
+  },
+  {
+   "id": "servicePerHour",
+   "label": "Service rate",
+   "min": 10,
+   "max": 100,
+   "step": 1,
+   "default": 50,
+   "unit": "/h",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Quiet hour",
+   "values": {
+    "arrivalPerHour": 20
+   }
+  },
+  {
+   "name": "Busy hour",
+   "values": {
+    "arrivalPerHour": 45
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Arrivals are random",
+   "caption": "Customers arrive unpredictably, not evenly spaced.",
+   "narration": "Customers arrive unpredictably, not evenly spaced.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Utilization rules",
+   "caption": "Utilization is arrival rate divided by service rate.",
+   "narration": "Utilization is arrival rate divided by service rate.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Waits bend upward",
+   "caption": "Waiting time grows like 1/(service - arrival).",
+   "narration": "Waiting time grows like 1/(service - arrival).",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Near full is chaos",
+   "caption": "At 90 percent busy, waits are many times longer than at 50.",
+   "narration": "At 90 percent busy, waits are many times longer than at 50.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Little's law links",
+   "caption": "Average in system equals arrival rate times time in system.",
+   "narration": "Average in system equals arrival rate times time in system.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Capacity buys calm",
+   "caption": "Small service increases slash waits near saturation.",
+   "narration": "Small service increases slash waits near saturation.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "utilizationPct",
+   "label": "Utilization",
+   "unit": "%",
+   "decimals": 0
+  },
+  {
+   "key": "waitMin",
+   "label": "Time in system",
+   "unit": "min",
+   "decimals": 1
+  },
+  {
+   "key": "avgInSystem",
+   "label": "Average in system",
+   "unit": "people",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Push utilization to at least 90 percent.",
+  "output_key": "utilizationPct",
+  "target_min": 90,
+  "target_max": 99
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "M/M/1 queue: rho = lambda/mu, mean time in system W = 1/(mu - lambda), mean number L = lambda W.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Stable queue; arrivals capped at 99 percent of service for display. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

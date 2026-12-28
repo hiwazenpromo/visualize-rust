@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "water-cycle",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 95054,
+  "total_duration_ms": 30426,
+  "embedded_estimate_bytes": 118820,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 5146, "bytes": 15778, "bitrate_bps": 24528, "channels": 1, "sha256": "d856b6723389eb7bf581ee22ed250d46f21baa45b23d0b70d67ac563cf93c30c"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 4423, "bytes": 13972, "bitrate_bps": 25271, "channels": 1, "sha256": "565922e771665e2222b6467a2cc652e7e864260b4305e2e410971f1e28f0fbc2"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 4798, "bytes": 15071, "bitrate_bps": 25128, "channels": 1, "sha256": "39eb2160f97166a71625306edae316ab0beb3865db6ed240be703e9c1e5fe34f"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 4840, "bytes": 15153, "bitrate_bps": 25046, "channels": 1, "sha256": "cb5cf7b13b5badbd0851be4d33a8934d65f565ef2dda9d1c9a86e65a9a65ef89"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 5916, "bytes": 18429, "bitrate_bps": 24920, "channels": 1, "sha256": "d8d16f4764391957db593edc18fba863ecc04993c8b71c515a67b7c79bfb0e19"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 5303, "bytes": 16651, "bitrate_bps": 25119, "channels": 1, "sha256": "112653a419e3660d1a4bbf6ebe9e749a6063d99a546c66ff4b677aa1d59dddba"}
+  ]
+}

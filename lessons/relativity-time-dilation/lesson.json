@@ -1,0 +1,158 @@
+{
+ "slug": "relativity-time-dilation",
+ "lang": "en",
+ "topic": "Time slows at speed",
+ "about": "Explain gamma and traveler time from velocity as a fraction of light speed.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "velocityPctC",
+   "label": "Velocity",
+   "min": 0,
+   "max": 99,
+   "step": 1,
+   "default": 80,
+   "unit": "% of c",
+   "stops": []
+  },
+  {
+   "id": "earthYears",
+   "label": "Earth years",
+   "min": 1,
+   "max": 50,
+   "step": 1,
+   "default": 10,
+   "unit": "yr",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow ship",
+   "values": {
+    "velocityPctC": 10
+   }
+  },
+  {
+   "name": "Fast ship",
+   "values": {
+    "velocityPctC": 95
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Light speed is absolute",
+   "caption": "Every observer measures the same speed of light.",
+   "narration": "Every observer measures the same speed of light.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Moving clocks tick slow",
+   "caption": "That constancy forces moving clocks to run slow.",
+   "narration": "That constancy forces moving clocks to run slow.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Gamma measures it",
+   "caption": "The Lorentz factor gamma grows near light speed.",
+   "narration": "The Lorentz factor gamma grows near light speed.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Everyday speeds hide it",
+   "caption": "At road speeds gamma differs from 1 by almost nothing.",
+   "narration": "At road speeds gamma differs from 1 by almost nothing.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Traveler ages less",
+   "caption": "The fast traveler returns younger than Earth twins.",
+   "narration": "The fast traveler returns younger than Earth twins.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "No free lunch",
+   "caption": "Reaching light speed would need infinite energy.",
+   "narration": "Reaching light speed would need infinite energy.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "gamma",
+   "label": "Lorentz factor",
+   "unit": "x",
+   "decimals": 2
+  },
+  {
+   "key": "travelerYears",
+   "label": "Traveler years",
+   "unit": "yr",
+   "decimals": 1
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach a Lorentz factor of at least 5.",
+  "output_key": "gamma",
+  "target_min": 5,
+  "target_max": 10
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Lorentz factor gamma = 1/sqrt(1 - beta^2); traveler time = Earth time / gamma.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Inertial motion, turnaround ignored. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "recursion-tree",
+ "lang": "en",
+ "topic": "How recursion branches",
+ "about": "Explain total calls from branching factor and depth.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "branching",
+   "label": "Branching factor",
+   "min": 1,
+   "max": 5,
+   "step": 1,
+   "default": 2,
+   "unit": "calls",
+   "stops": []
+  },
+  {
+   "id": "depth",
+   "label": "Depth",
+   "min": 1,
+   "max": 12,
+   "step": 1,
+   "default": 4,
+   "unit": "levels",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Binary recursion",
+   "values": {
+    "branching": 2
+   }
+  },
+  {
+   "name": "Ternary recursion",
+   "values": {
+    "branching": 3
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "One call splits",
+   "caption": "Each call spawns a fixed number of smaller calls.",
+   "narration": "Each call spawns a fixed number of smaller calls.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Levels multiply",
+   "caption": "Every level has branching-factor times more nodes.",
+   "narration": "Every level has branching-factor times more nodes.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Leaves dominate",
+   "caption": "Most nodes sit at the deepest level of the tree.",
+   "narration": "Most nodes sit at the deepest level of the tree.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Geometric sum",
+   "caption": "Total nodes are a geometric series over the levels.",
+   "narration": "Total nodes are a geometric series over the levels.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Depth is expensive",
+   "caption": "One extra level multiplies the leaf count.",
+   "narration": "One extra level multiplies the leaf count.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Memoization prunes",
+   "caption": "Caching repeated subcalls collapses the tree.",
+   "narration": "Caching repeated subcalls collapses the tree.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "totalNodes",
+   "label": "Total calls",
+   "unit": "calls",
+   "decimals": 0
+  },
+  {
+   "key": "leafNodes",
+   "label": "Leaf calls",
+   "unit": "calls",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Grow the tree past 1000 total calls.",
+  "output_key": "totalNodes",
+  "target_min": 1000,
+  "target_max": 1000000000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "A full recursion tree has a^d leaves and (a^(d+1)-1)/(a-1) total nodes for branching a > 1 (d+1 if a = 1).",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Full tree, every call branches equally. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

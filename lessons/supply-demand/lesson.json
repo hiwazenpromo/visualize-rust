@@ -1,0 +1,164 @@
+{
+ "slug": "supply-demand",
+ "lang": "en",
+ "topic": "How supply and demand set prices",
+ "about": "Explain equilibrium, shortage and surplus.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "price",
+   "label": "Price",
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "default": 50,
+   "unit": null,
+   "stops": []
+  },
+  {
+   "id": "demandShift",
+   "label": "Demand shift",
+   "min": -50,
+   "max": 50,
+   "step": 1,
+   "default": 0,
+   "unit": null,
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Boom",
+   "values": {
+    "demandShift": 40
+   }
+  },
+  {
+   "name": "Slump",
+   "values": {
+    "demandShift": -40
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Buyers slope down",
+   "caption": "Higher prices reduce quantity demanded.",
+   "narration": "Higher prices reduce quantity demanded.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Sellers slope up",
+   "caption": "Higher prices invite more supply.",
+   "narration": "Higher prices invite more supply.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Crossing point",
+   "caption": "Equilibrium is where the curves meet.",
+   "narration": "Equilibrium is where the curves meet.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Price too low",
+   "caption": "Shortage appears and queues form.",
+   "narration": "Shortage appears and queues form.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Price too high",
+   "caption": "Surplus piles up unsold.",
+   "narration": "Surplus piles up unsold.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Shocks shift curves",
+   "caption": "Income or cost changes move whole curves.",
+   "narration": "Income or cost changes move whole curves.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "quantityDemanded",
+   "label": "Demanded",
+   "unit": null,
+   "decimals": 0
+  },
+  {
+   "key": "quantitySupplied",
+   "label": "Supplied",
+   "unit": null,
+   "decimals": 0
+  },
+  {
+   "key": "shortage",
+   "label": "Shortage",
+   "unit": null,
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Create a shortage above 50.",
+  "output_key": "shortage",
+  "target_min": 50,
+  "target_max": 500
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Equilibrium price balances quantity demanded and supplied.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Textbook formula; verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

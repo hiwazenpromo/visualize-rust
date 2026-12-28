@@ -1,0 +1,160 @@
+{
+ "slug": "water-cycle",
+ "lang": "en",
+ "topic": "Where rainwater goes",
+ "about": "Explain how rainfall splits into runoff and infiltration.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "rainfallMmYr",
+   "label": "Rainfall",
+   "min": 200,
+   "max": 3000,
+   "step": 50,
+   "default": 1000,
+   "unit": "mm/yr",
+   "stops": []
+  },
+  {
+   "id": "runoffPct",
+   "label": "Runoff share",
+   "min": 5,
+   "max": 80,
+   "step": 1,
+   "default": 40,
+   "unit": "%",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Arid land",
+   "values": {
+    "rainfallMmYr": 300,
+    "runoffPct": 10
+   }
+  },
+  {
+   "name": "Humid land",
+   "values": {
+    "rainfallMmYr": 2000,
+    "runoffPct": 50
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Rain arrives",
+   "caption": "Precipitation is the water income of a landscape.",
+   "narration": "Precipitation is the water income of a landscape.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Runoff leaves fast",
+   "caption": "Surface runoff races to streams within hours.",
+   "narration": "Surface runoff races to streams within hours.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Infiltration soaks in",
+   "caption": "The rest infiltrates soil and recharges groundwater.",
+   "narration": "The rest infiltrates soil and recharges groundwater.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Paving flips the split",
+   "caption": "Impervious surfaces send far more water to runoff.",
+   "narration": "Impervious surfaces send far more water to runoff.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Conservation holds",
+   "caption": "Rainfall equals runoff plus infiltration plus storage change.",
+   "narration": "Rainfall equals runoff plus infiltration plus storage change.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Floods follow runoff",
+   "caption": "High runoff share means flashier, flood-prone streams.",
+   "narration": "High runoff share means flashier, flood-prone streams.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "runoffMm",
+   "label": "Runoff",
+   "unit": "mm/yr",
+   "decimals": 0
+  },
+  {
+   "key": "infiltrationMm",
+   "label": "Infiltration",
+   "unit": "mm/yr",
+   "decimals": 0
+  }
+ ],
+ "challenge": {
+  "prompt": "Reach at least 1000 mm/yr of runoff.",
+  "output_key": "runoffMm",
+  "target_min": 1000,
+  "target_max": 3000
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Water balance P = Q + I (storage change zero): runoff Q is the runoff share of precipitation P, infiltration I the rest.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Simplified annual partition; evapotranspiration folded into infiltration. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

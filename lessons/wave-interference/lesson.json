@@ -1,0 +1,158 @@
+{
+ "slug": "wave-interference",
+ "lang": "en",
+ "topic": "How waves interfere",
+ "about": "Explain double-slit fringe spacing from wavelength and screen distance.",
+ "engine": "spatial",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "wavelengthNm",
+   "label": "Wavelength",
+   "min": 380,
+   "max": 750,
+   "step": 5,
+   "default": 550,
+   "unit": "nm",
+   "stops": []
+  },
+  {
+   "id": "screenDistM",
+   "label": "Screen distance",
+   "min": 0.2,
+   "max": 3,
+   "step": 0.1,
+   "default": 1,
+   "unit": "m",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Violet light",
+   "values": {
+    "wavelengthNm": 400
+   }
+  },
+  {
+   "name": "Red light",
+   "values": {
+    "wavelengthNm": 700
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Two paths",
+   "caption": "Light through two slits travels two slightly different paths.",
+   "narration": "Light through two slits travels two slightly different paths.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Path difference decides",
+   "caption": "Whole wavelengths reinforce; half wavelengths cancel.",
+   "narration": "Whole wavelengths reinforce; half wavelengths cancel.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Fringes appear",
+   "caption": "Bright and dark bands alternate across the screen.",
+   "narration": "Bright and dark bands alternate across the screen.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Longer waves spread",
+   "caption": "Red light makes wider-spaced fringes than violet.",
+   "narration": "Red light makes wider-spaced fringes than violet.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Distance magnifies",
+   "caption": "Moving the screen back stretches the pattern.",
+   "narration": "Moving the screen back stretches the pattern.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Slits fixed here",
+   "caption": "Slit separation is held at 0.25 mm in this lesson.",
+   "narration": "Slit separation is held at 0.25 mm in this lesson.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "fringeSpacingMm",
+   "label": "Fringe spacing",
+   "unit": "mm",
+   "decimals": 2
+  },
+  {
+   "key": "fringeAngleMrad",
+   "label": "Fringe angle",
+   "unit": "mrad",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Make the fringe spacing at least 5 mm.",
+  "output_key": "fringeSpacingMm",
+  "target_min": 5,
+  "target_max": 20
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Double-slit fringe spacing delta-y = lambda L / d with slit separation d = 0.25 mm; angle approx lambda/d.",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Small-angle approximation, monochromatic light. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

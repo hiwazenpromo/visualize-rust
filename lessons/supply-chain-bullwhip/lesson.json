@@ -1,0 +1,158 @@
+{
+ "slug": "supply-chain-bullwhip",
+ "lang": "en",
+ "topic": "How orders whip upstream",
+ "about": "Explain order-variance amplification from lead time and forecast window.",
+ "engine": "diagram",
+ "mode": "studio",
+ "controls": [
+  {
+   "id": "leadTimeWeeks",
+   "label": "Lead time",
+   "min": 1,
+   "max": 12,
+   "step": 1,
+   "default": 4,
+   "unit": "weeks",
+   "stops": []
+  },
+  {
+   "id": "forecastWindowWeeks",
+   "label": "Forecast window",
+   "min": 2,
+   "max": 52,
+   "step": 1,
+   "default": 10,
+   "unit": "weeks",
+   "stops": []
+  }
+ ],
+ "variants": [
+  {
+   "name": "Short lead time",
+   "values": {
+    "leadTimeWeeks": 1
+   }
+  },
+  {
+   "name": "Long lead time",
+   "values": {
+    "leadTimeWeeks": 10
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Demand wobbles",
+   "caption": "Customer demand varies a little week to week.",
+   "narration": "Customer demand varies a little week to week.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Forecasts chase it",
+   "caption": "Each tier re-forecasts from the orders it sees.",
+   "narration": "Each tier re-forecasts from the orders it sees.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Lead time amplifies",
+   "caption": "Longer replenishment lead times magnify order swings.",
+   "narration": "Longer replenishment lead times magnify order swings.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Variance ratio measures",
+   "caption": "Upstream order variance divided by demand variance.",
+   "narration": "Upstream order variance divided by demand variance.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Wider windows calm",
+   "caption": "Averaging forecasts over more weeks dampens the whip.",
+   "narration": "Averaging forecasts over more weeks dampens the whip.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  },
+  {
+   "title": "Factories feel whips",
+   "caption": "Small retail wobbles become huge factory swings.",
+   "narration": "Small retail wobbles become huge factory swings.",
+   "focus": [],
+   "accents": [],
+   "sim": {},
+   "claims": [
+    "c1"
+   ],
+   "level_captions": {}
+  }
+ ],
+ "telemetry": [
+  {
+   "key": "varianceRatio",
+   "label": "Variance ratio",
+   "unit": "x",
+   "decimals": 2
+  },
+  {
+   "key": "sdRatio",
+   "label": "Std-dev ratio",
+   "unit": "x",
+   "decimals": 2
+  }
+ ],
+ "challenge": {
+  "prompt": "Amplify order variance at least 5x.",
+  "output_key": "varianceRatio",
+  "target_min": 5,
+  "target_max": 100
+ },
+ "evidence": {
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Bullwhip variance ratio = 1 + 2L/p + 2(L/p)^2 for lead time L and moving-average forecast window p (Chen et al.).",
+    "source_title": "Standard textbook relation",
+    "source_url": null,
+    "excerpt_sha256": null,
+    "assumption": "Moving-average forecasting, order-up-to policy. Verify against primary source before citing."
+   }
+  ],
+  "refresh_by": null,
+  "domain": null
+ },
+ "pedagogy": {
+  "what_ifs": [],
+  "compare": null,
+  "guide": [],
+  "levels": []
+ }
+}

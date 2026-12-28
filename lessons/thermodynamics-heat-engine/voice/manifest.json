@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "slug": "thermodynamics-heat-engine",
+  "lang": "en",
+  "engine": "prerendered-opus",
+  "embedded_format": "opus-base85",
+  "sample_rate": 48000,
+  "total_bytes": 84084,
+  "total_duration_ms": 27157,
+  "embedded_estimate_bytes": 105105,
+  "budget_bytes": 358400,
+  "timbre_measured": false,
+  "tracks": [
+    {"step": 1, "file": "step-1.opus", "duration_ms": 4450, "bytes": 13816, "bitrate_bps": 24837, "channels": 1, "sha256": "1fad19fd097cb37a56ed073faf5b02ce6b55af45bd6ec67490d6ad4bf3b08db9"},
+    {"step": 2, "file": "step-2.opus", "duration_ms": 3987, "bytes": 12392, "bitrate_bps": 24864, "channels": 1, "sha256": "1da8f4e11734f47c0270b79405d0261cc5a121fd18bf0b7b7107da8bd5aa6a6b"},
+    {"step": 3, "file": "step-3.opus", "duration_ms": 4424, "bytes": 13715, "bitrate_bps": 24801, "channels": 1, "sha256": "a67646e0d00c303037c578c03472502275ffcbc5d89853ad802c43e361727bc8"},
+    {"step": 4, "file": "step-4.opus", "duration_ms": 5429, "bytes": 16715, "bitrate_bps": 24630, "channels": 1, "sha256": "bc0db7886b83d34fab6847cf6e18611b533831d2c27482cfe6d29a50da1bd12c"},
+    {"step": 5, "file": "step-5.opus", "duration_ms": 3971, "bytes": 12301, "bitrate_bps": 24781, "channels": 1, "sha256": "71b54d5a9dca7915c53e86400194b81666eed91373dc9684332b333b24080038"},
+    {"step": 6, "file": "step-6.opus", "duration_ms": 4896, "bytes": 15145, "bitrate_bps": 24746, "channels": 1, "sha256": "227dcdc712953ec4edfcef0c18baf684261544eccae9fb613ba121ba222eb116"}
+  ]
+}
